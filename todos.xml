@@ -1,0 +1,2368 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<shoppinguolafiliados tp="cat">
+	<ct id="1">
+		<n path="/">Shopping UOL</n>
+	</ct>
+	<pc nf="17">
+		<catr id="62" nf="4" ip="1" raiz="62">
+			<n>Artigos Religiosos</n>
+			<lnk url="http://xml.shopping.uol.com.br/artigos-religiosos.html?idtURL=64806"></lnk>
+			<fil id="64" ip="62" nf="0" raiz="62">
+				<n>Católicos</n>
+				<lnk url="http://xml.shopping.uol.com.br/catolicos.html?idtURL=64806"></lnk>
+			</fil>
+			<fil id="65" ip="62" nf="0" raiz="62">
+				<n>Espíritas</n>
+				<lnk url="http://xml.shopping.uol.com.br/espiritas.html?idtURL=64806"></lnk>
+			</fil>
+			<fil id="66" ip="62" nf="0" raiz="62">
+				<n>Evangélicos</n>
+				<lnk url="http://xml.shopping.uol.com.br/evangelicos.html?idtURL=64806"></lnk>
+			</fil>
+			<fil id="69" ip="62" nf="0" raiz="62">
+				<n>Judaicos</n>
+				<lnk url="http://xml.shopping.uol.com.br/judaicos.html?idtURL=64806"></lnk>
+			</fil>
+		</catr>
+		<catr id="185" nf="71" ip="1" raiz="185">
+		<n>Casa, Construção e Jardim</n>
+		<lnk url="http://xml.shopping.uol.com.br/casa-construcao-e-jardim.html?idtURL=64806"></lnk>
+		<fil id="2170" ip="185" nf="0" raiz="185">
+		<n>Abraçadeira</n>
+		<lnk url="http://xml.shopping.uol.com.br/abracadeira.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="186" ip="185" nf="0" raiz="185">
+		<n>Acabamento</n>
+		<lnk url="http://xml.shopping.uol.com.br/acabamento.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="196" ip="185" nf="0" raiz="185">
+		<n>Acessórios para Pintura</n>
+		<lnk url="http://xml.shopping.uol.com.br/acessorios-para-pintura.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2343" ip="185" nf="0" raiz="185">
+		<n>Alarme Residencial</n>
+		<lnk url="http://xml.shopping.uol.com.br/alarme-residencial.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2185" ip="185" nf="0" raiz="185">
+		<n>Álcool</n>
+		<lnk url="http://xml.shopping.uol.com.br/alcool.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2272" ip="185" nf="0" raiz="185">
+		<n>Alicate</n>
+		<lnk url="http://xml.shopping.uol.com.br/alicate.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2186" ip="185" nf="0" raiz="185">
+		<n>Alvejante</n>
+		<lnk url="http://xml.shopping.uol.com.br/alvejante.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2197" ip="185" nf="0" raiz="185">
+		<n>Arco de Serra</n>
+		<lnk url="http://xml.shopping.uol.com.br/arco-de-serra.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="190" ip="185" nf="0" raiz="185">
+		<n>Assento e Vaso Sanitário</n>
+		<lnk url="http://xml.shopping.uol.com.br/assento-e-vaso-sanitario.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2325" ip="185" nf="0" raiz="185">
+		<n>Azulejo, Piso e Revestimento</n>
+		<lnk url="http://xml.shopping.uol.com.br/azulejo-piso-e-revestimento.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2386" ip="185" nf="0" raiz="185">
+		<n>Balde e Bacia</n>
+		<lnk url="http://xml.shopping.uol.com.br/balde-e-bacia.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2338" ip="185" nf="0" raiz="185">
+		<n>Banheira</n>
+		<lnk url="http://xml.shopping.uol.com.br/banheira.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="191" ip="185" nf="0" raiz="185">
+		<n>Bomba D' Água</n>
+		<lnk url="http://xml.shopping.uol.com.br/bomba-d-agua.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2198" ip="185" nf="0" raiz="185">
+		<n>Broca</n>
+		<lnk url="http://xml.shopping.uol.com.br/broca.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2365" ip="185" nf="0" raiz="185">
+		<n>Cadeado</n>
+		<lnk url="http://xml.shopping.uol.com.br/cadeado.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2390" ip="185" nf="0" raiz="185">
+		<n>Caixa de Ferramentas</n>
+		<lnk url="http://xml.shopping.uol.com.br/caixa-de-ferramentas.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2167" ip="185" nf="0" raiz="185">
+		<n>Câmera de Segurança</n>
+		<lnk url="http://xml.shopping.uol.com.br/camera-de-seguranca.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2177" ip="185" nf="0" raiz="185">
+		<n>Canaleta</n>
+		<lnk url="http://xml.shopping.uol.com.br/canaleta.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2199" ip="185" nf="0" raiz="185">
+		<n>Chave</n>
+		<lnk url="http://xml.shopping.uol.com.br/chave.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2391" ip="185" nf="0" raiz="185">
+		<n>Cofre</n>
+		<lnk url="http://xml.shopping.uol.com.br/cofre.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="194" ip="185" nf="0" raiz="185">
+		<n>Compressor</n>
+		<lnk url="http://xml.shopping.uol.com.br/compressor.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="195" ip="185" nf="0" raiz="185">
+		<n>Cortador de Grama</n>
+		<lnk url="http://xml.shopping.uol.com.br/cortador-de-grama.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2441" ip="185" nf="0" raiz="185">
+		<n>Desinfetante</n>
+		<lnk url="http://xml.shopping.uol.com.br/desinfetante.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2193" ip="185" nf="0" raiz="185">
+		<n>Detergente</n>
+		<lnk url="http://xml.shopping.uol.com.br/detergente.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="197" ip="185" nf="0" raiz="185">
+		<n>Escada</n>
+		<lnk url="http://xml.shopping.uol.com.br/escada.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2359" ip="185" nf="0" raiz="185">
+		<n>Escova de Limpeza</n>
+		<lnk url="http://xml.shopping.uol.com.br/escova-de-limpeza.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2360" ip="185" nf="0" raiz="185">
+		<n>Esponja de Limpeza</n>
+		<lnk url="http://xml.shopping.uol.com.br/esponja-de-limpeza.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2266" ip="185" nf="0" raiz="185">
+		<n>Fechadura</n>
+		<lnk url="http://xml.shopping.uol.com.br/fechadura.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2389" ip="185" nf="0" raiz="185">
+		<n>Ferragens</n>
+		<lnk url="http://xml.shopping.uol.com.br/ferragens.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="199" ip="185" nf="0" raiz="185">
+		<n>Ferramenta Elétrica</n>
+		<lnk url="http://xml.shopping.uol.com.br/ferramenta-eletrica.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="200" ip="185" nf="0" raiz="185">
+		<n>Ferramenta para Jardinagem</n>
+		<lnk url="http://xml.shopping.uol.com.br/ferramenta-para-jardinagem.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2178" ip="185" nf="0" raiz="185">
+		<n>Fita Isolante</n>
+		<lnk url="http://xml.shopping.uol.com.br/fita-isolante.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="201" ip="185" nf="0" raiz="185">
+		<n>Furadeira e Parafusadeira</n>
+		<lnk url="http://xml.shopping.uol.com.br/furadeira-e-parafusadeira.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="202" ip="185" nf="0" raiz="185">
+		<n>Gerador</n>
+		<lnk url="http://xml.shopping.uol.com.br/gerador.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="203" ip="185" nf="0" raiz="185">
+		<n>Hidráulica</n>
+		<lnk url="http://xml.shopping.uol.com.br/hidraulica.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="204" ip="185" nf="0" raiz="185">
+		<n>Iluminação</n>
+		<lnk url="http://xml.shopping.uol.com.br/iluminacao.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2405" ip="185" nf="0" raiz="185">
+		<n>Inseticida</n>
+		<lnk url="http://xml.shopping.uol.com.br/inseticida.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="205" ip="185" nf="0" raiz="185">
+		<n>Instrumentos de Medição</n>
+		<lnk url="http://xml.shopping.uol.com.br/instrumentos-de-medicao.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2267" ip="185" nf="0" raiz="185">
+		<n>Interfone e Campainha</n>
+		<lnk url="http://xml.shopping.uol.com.br/interfone-e-campainha.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="206" ip="185" nf="0" raiz="185">
+		<n>Jardineira</n>
+		<lnk url="http://xml.shopping.uol.com.br/jardineira.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2201" ip="185" nf="0" raiz="185">
+		<n>Kit de Ferramentas Manuais</n>
+		<lnk url="http://xml.shopping.uol.com.br/kit-de-ferramentas-manuais.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="208" ip="185" nf="0" raiz="185">
+		<n>Lixeira</n>
+		<lnk url="http://xml.shopping.uol.com.br/lixeira.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="209" ip="185" nf="0" raiz="185">
+		<n>Lona</n>
+		<lnk url="http://xml.shopping.uol.com.br/lona.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2358" ip="185" nf="0" raiz="185">
+		<n>Luva</n>
+		<lnk url="http://xml.shopping.uol.com.br/luva.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2168" ip="185" nf="0" raiz="185">
+		<n>Luz de Emergência</n>
+		<lnk url="http://xml.shopping.uol.com.br/luz-de-emergencia.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2204" ip="185" nf="0" raiz="185">
+		<n>Martelo</n>
+		<lnk url="http://xml.shopping.uol.com.br/martelo.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2191" ip="185" nf="0" raiz="185">
+		<n>Multi Uso</n>
+		<lnk url="http://xml.shopping.uol.com.br/multi-uso.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2408" ip="185" nf="0" raiz="185">
+		<n>Odorizador e Purificador de Ambiente</n>
+		<lnk url="http://xml.shopping.uol.com.br/odorizador-e-purificador-de-ambiente.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="198" ip="185" nf="0" raiz="185">
+		<n>Outras Ferramentas Manuais</n>
+		<lnk url="http://xml.shopping.uol.com.br/outras-ferramentas-manuais.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="211" ip="185" nf="0" raiz="185">
+		<n>Outros Materiais de Construção</n>
+		<lnk url="http://xml.shopping.uol.com.br/outros-materiais-de-construcao.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="212" ip="185" nf="0" raiz="185">
+		<n>Outros Materiais Elétricos</n>
+		<lnk url="http://xml.shopping.uol.com.br/outros-materiais-eletricos.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="213" ip="185" nf="0" raiz="185">
+		<n>Outros Materiais para Limpeza</n>
+		<lnk url="http://xml.shopping.uol.com.br/outros-materiais-para-limpeza.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="188" ip="185" nf="0" raiz="185">
+		<n>Outros Produtos de Segurança para Residências</n>
+		<lnk url="http://xml.shopping.uol.com.br/outros-produtos-de-seguranca-para-residencias.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2364" ip="185" nf="0" raiz="185">
+		<n>Puxador</n>
+		<lnk url="http://xml.shopping.uol.com.br/puxador.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2406" ip="185" nf="0" raiz="185">
+		<n>Raticida</n>
+		<lnk url="http://xml.shopping.uol.com.br/raticida.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2407" ip="185" nf="0" raiz="185">
+		<n>Repelente de Animais</n>
+		<lnk url="http://xml.shopping.uol.com.br/repelente-de-animais.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2356" ip="185" nf="0" raiz="185">
+		<n>Rodo</n>
+		<lnk url="http://xml.shopping.uol.com.br/rodo.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="218" ip="185" nf="0" raiz="185">
+		<n>Semente</n>
+		<lnk url="http://xml.shopping.uol.com.br/semente.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2169" ip="185" nf="0" raiz="185">
+		<n>Sensor</n>
+		<lnk url="http://xml.shopping.uol.com.br/sensor.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2207" ip="185" nf="0" raiz="185">
+		<n>Serra</n>
+		<lnk url="http://xml.shopping.uol.com.br/serra.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2208" ip="185" nf="0" raiz="185">
+		<n>Serrote</n>
+		<lnk url="http://xml.shopping.uol.com.br/serrote.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2181" ip="185" nf="0" raiz="185">
+		<n>Soquete</n>
+		<lnk url="http://xml.shopping.uol.com.br/soquete.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2174" ip="185" nf="0" raiz="185">
+		<n>Telha</n>
+		<lnk url="http://xml.shopping.uol.com.br/telha.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="219" ip="185" nf="0" raiz="185">
+		<n>Tinta</n>
+		<lnk url="http://xml.shopping.uol.com.br/tinta.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2182" ip="185" nf="0" raiz="185">
+		<n>Tomada</n>
+		<lnk url="http://xml.shopping.uol.com.br/tomada.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2210" ip="185" nf="0" raiz="185">
+		<n>Torques</n>
+		<lnk url="http://xml.shopping.uol.com.br/torques.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2183" ip="185" nf="0" raiz="185">
+		<n>Transformador</n>
+		<lnk url="http://xml.shopping.uol.com.br/transformador.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2211" ip="185" nf="0" raiz="185">
+		<n>Trena</n>
+		<lnk url="http://xml.shopping.uol.com.br/trena.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2440" ip="185" nf="0" raiz="185">
+		<n>Varal</n>
+		<lnk url="http://xml.shopping.uol.com.br/varal.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="221" ip="185" nf="0" raiz="185">
+		<n>Vaso e Cachepô</n>
+		<lnk url="http://xml.shopping.uol.com.br/vaso-e-cachepo.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2357" ip="185" nf="0" raiz="185">
+		<n>Vassoura</n>
+		<lnk url="http://xml.shopping.uol.com.br/vassoura.html?idtURL=64806"></lnk>
+		</fil>
+		</catr>
+		<catr id="223" nf="13" ip="1" raiz="223">
+		<n>Cine e Foto</n>
+		<lnk url="http://xml.shopping.uol.com.br/cine-e-foto.html?idtURL=64806"></lnk>
+		<fil id="227" ip="223" nf="0" raiz="223">
+		<n>Bolsa e Estojo</n>
+		<lnk url="http://xml.shopping.uol.com.br/bolsa-e-estojo.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="228" ip="223" nf="0" raiz="223">
+		<n>Cabo e Adaptador para Câmeras</n>
+		<lnk url="http://xml.shopping.uol.com.br/cabo-e-adaptador-para-cameras.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="229" ip="223" nf="0" raiz="223">
+		<n>Caixa de Mergulho</n>
+		<lnk url="http://xml.shopping.uol.com.br/caixa-de-mergulho.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="232" ip="223" nf="0" raiz="223">
+		<n>Câmera Digital</n>
+		<lnk url="http://xml.shopping.uol.com.br/camera-digital.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="231" ip="223" nf="0" raiz="223">
+		<n>Câmera Fotográfica</n>
+		<lnk url="http://xml.shopping.uol.com.br/camera-fotografica.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="236" ip="223" nf="0" raiz="223">
+		<n>Filmadora</n>
+		<lnk url="http://xml.shopping.uol.com.br/filmadora.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="238" ip="223" nf="0" raiz="223">
+		<n>Fita e Mídia</n>
+		<lnk url="http://xml.shopping.uol.com.br/fita-e-midia.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="239" ip="223" nf="0" raiz="223">
+		<n>Flash</n>
+		<lnk url="http://xml.shopping.uol.com.br/flash.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="242" ip="223" nf="0" raiz="223">
+		<n>Lente e Filtro</n>
+		<lnk url="http://xml.shopping.uol.com.br/lente-e-filtro.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="1329" ip="223" nf="0" raiz="223">
+		<n>Outros Acessórios para Câmeras</n>
+		<lnk url="http://xml.shopping.uol.com.br/outros-acessorios-para-cameras.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="1230" ip="223" nf="0" raiz="223">
+		<n>Outros Acessórios para Filmadora</n>
+		<lnk url="http://xml.shopping.uol.com.br/outros-acessorios-para-filmadora.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="245" ip="223" nf="0" raiz="223">
+		<n>Porta-retrato Digital</n>
+		<lnk url="http://xml.shopping.uol.com.br/porta-retrato-digital.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="247" ip="223" nf="0" raiz="223">
+		<n>Tripé</n>
+		<lnk url="http://xml.shopping.uol.com.br/tripe.html?idtURL=64806"></lnk>
+		</fil>
+		</catr>
+		<catr id="2413" nf="11" ip="1" raiz="2413">
+		<n>Colecionáveis</n>
+		<lnk url="http://xml.shopping.uol.com.br/colecionaveis.html?idtURL=64806"></lnk>
+		<fil id="1267" ip="2413" nf="0" raiz="2413">
+		<n>Aeromodelismo</n>
+		<lnk url="http://xml.shopping.uol.com.br/aeromodelismo.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="1268" ip="2413" nf="0" raiz="2413">
+		<n>Automodelismo</n>
+		<lnk url="http://xml.shopping.uol.com.br/automodelismo.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2418" ip="2413" nf="0" raiz="2413">
+		<n>Boneco e Boneca Colecionável</n>
+		<lnk url="http://xml.shopping.uol.com.br/boneco-e-boneca-colecionavel.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2416" ip="2413" nf="0" raiz="2413">
+		<n>Carrinho de Brinquedo Colecionável</n>
+		<lnk url="http://xml.shopping.uol.com.br/carrinho-de-brinquedo-colecionavel.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="1269" ip="2413" nf="0" raiz="2413">
+		<n>Ferreomodelismo</n>
+		<lnk url="http://xml.shopping.uol.com.br/ferreomodelismo.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="1270" ip="2413" nf="0" raiz="2413">
+		<n>Helimodelismo</n>
+		<lnk url="http://xml.shopping.uol.com.br/helimodelismo.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="145" ip="2413" nf="0" raiz="2413">
+		<n>Miniaturas Colecionáveis</n>
+		<lnk url="http://xml.shopping.uol.com.br/miniaturas-colecionaveis.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="1271" ip="2413" nf="0" raiz="2413">
+		<n>Nautimodelismo</n>
+		<lnk url="http://xml.shopping.uol.com.br/nautimodelismo.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="148" ip="2413" nf="0" raiz="2413">
+		<n>Outros Artigos Colecionáveis</n>
+		<lnk url="http://xml.shopping.uol.com.br/outros-artigos-colecionaveis.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2417" ip="2413" nf="0" raiz="2413">
+		<n>Outros Veículos de Brinquedos Colecionáveis</n>
+		<lnk url="http://xml.shopping.uol.com.br/outros-veiculos-de-brinquedos-colecionaveis.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="1273" ip="2413" nf="0" raiz="2413">
+		<n>Plastimodelismo</n>
+		<lnk url="http://xml.shopping.uol.com.br/plastimodelismo.html?idtURL=64806"></lnk>
+		</fil>
+		</catr>
+		<catr id="274" nf="52" ip="1" raiz="274">
+		<n>Eletrodomésticos</n>
+		<lnk url="http://xml.shopping.uol.com.br/eletrodomesticos.html?idtURL=64806"></lnk>
+		<fil id="275" ip="274" nf="0" raiz="274">
+		<n>Adega de Vinhos</n>
+		<lnk url="http://xml.shopping.uol.com.br/adega-de-vinhos.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="340" ip="274" nf="0" raiz="274">
+		<n>Aquecedor de Água</n>
+		<lnk url="http://xml.shopping.uol.com.br/aquecedor-de-agua.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="341" ip="274" nf="0" raiz="274">
+		<n>Aquecedor de Ambiente</n>
+		<lnk url="http://xml.shopping.uol.com.br/aquecedor-de-ambiente.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="343" ip="274" nf="0" raiz="274">
+		<n>Aspirador de Pó e Água</n>
+		<lnk url="http://xml.shopping.uol.com.br/aspirador-de-po-e-agua.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="344" ip="274" nf="0" raiz="274">
+		<n>Batedeira</n>
+		<lnk url="http://xml.shopping.uol.com.br/batedeira.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="345" ip="274" nf="0" raiz="274">
+		<n>Bebedouro</n>
+		<lnk url="http://xml.shopping.uol.com.br/bebedouro.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="346" ip="274" nf="0" raiz="274">
+		<n>Cafeteira</n>
+		<lnk url="http://xml.shopping.uol.com.br/cafeteira.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="1249" ip="274" nf="0" raiz="274">
+		<n>Centrífuga de Alimentos</n>
+		<lnk url="http://xml.shopping.uol.com.br/centrifuga-de-alimentos.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="348" ip="274" nf="0" raiz="274">
+		<n>Chopeira</n>
+		<lnk url="http://xml.shopping.uol.com.br/chopeira.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="349" ip="274" nf="0" raiz="274">
+		<n>Churrasqueira</n>
+		<lnk url="http://xml.shopping.uol.com.br/churrasqueira.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="276" ip="274" nf="0" raiz="274">
+		<n>Chuveiro e Ducha</n>
+		<lnk url="http://xml.shopping.uol.com.br/chuveiro-e-ducha.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="350" ip="274" nf="0" raiz="274">
+		<n>Climatizador de Ar</n>
+		<lnk url="http://xml.shopping.uol.com.br/climatizador-de-ar.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="277" ip="274" nf="0" raiz="274">
+		<n>Coifa e Depurador de Ar</n>
+		<lnk url="http://xml.shopping.uol.com.br/coifa-e-depurador-de-ar.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="278" ip="274" nf="0" raiz="274">
+		<n>Condicionador de Ar</n>
+		<lnk url="http://xml.shopping.uol.com.br/condicionador-de-ar.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="351" ip="274" nf="0" raiz="274">
+		<n>Desumidificador</n>
+		<lnk url="http://xml.shopping.uol.com.br/desumidificador.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="352" ip="274" nf="0" raiz="274">
+		<n>Enceradeira</n>
+		<lnk url="http://xml.shopping.uol.com.br/enceradeira.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="353" ip="274" nf="0" raiz="274">
+		<n>Espremedor de Frutas</n>
+		<lnk url="http://xml.shopping.uol.com.br/espremedor-de-frutas.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="354" ip="274" nf="0" raiz="274">
+		<n>Estufa de Alimentos</n>
+		<lnk url="http://xml.shopping.uol.com.br/estufa-de-alimentos.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="280" ip="274" nf="0" raiz="274">
+		<n>Exaustor</n>
+		<lnk url="http://xml.shopping.uol.com.br/exaustor.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="355" ip="274" nf="0" raiz="274">
+		<n>Faca Elétrica</n>
+		<lnk url="http://xml.shopping.uol.com.br/faca-eletrica.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="356" ip="274" nf="0" raiz="274">
+		<n>Fatiador de Frios</n>
+		<lnk url="http://xml.shopping.uol.com.br/fatiador-de-frios.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="357" ip="274" nf="0" raiz="274">
+		<n>Ferro de Passar Roupas</n>
+		<lnk url="http://xml.shopping.uol.com.br/ferro-de-passar-roupas.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="281" ip="274" nf="0" raiz="274">
+		<n>Fogão</n>
+		<lnk url="http://xml.shopping.uol.com.br/fogao.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="282" ip="274" nf="0" raiz="274">
+		<n>Forno</n>
+		<lnk url="http://xml.shopping.uol.com.br/forno.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="283" ip="274" nf="0" raiz="274">
+		<n>Freezer</n>
+		<lnk url="http://xml.shopping.uol.com.br/freezer.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="358" ip="274" nf="0" raiz="274">
+		<n>Fritadeira</n>
+		<lnk url="http://xml.shopping.uol.com.br/fritadeira.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="359" ip="274" nf="0" raiz="274">
+		<n>Grill e Sanduicheira</n>
+		<lnk url="http://xml.shopping.uol.com.br/grill-e-sanduicheira.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="360" ip="274" nf="0" raiz="274">
+		<n>Higienizador a Vapor</n>
+		<lnk url="http://xml.shopping.uol.com.br/higienizador-a-vapor.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="361" ip="274" nf="0" raiz="274">
+		<n>Jarra Elétrica</n>
+		<lnk url="http://xml.shopping.uol.com.br/jarra-eletrica.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="362" ip="274" nf="0" raiz="274">
+		<n>Lava a Jato</n>
+		<lnk url="http://xml.shopping.uol.com.br/lava-a-jato.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="285" ip="274" nf="0" raiz="274">
+		<n>Lavadora de Louças</n>
+		<lnk url="http://xml.shopping.uol.com.br/lavadora-de-loucas.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="286" ip="274" nf="0" raiz="274">
+		<n>Lavadora de Roupas</n>
+		<lnk url="http://xml.shopping.uol.com.br/lavadora-de-roupas.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="363" ip="274" nf="0" raiz="274">
+		<n>Liquidificador</n>
+		<lnk url="http://xml.shopping.uol.com.br/liquidificador.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="364" ip="274" nf="0" raiz="274">
+		<n>Máquina de Costura</n>
+		<lnk url="http://xml.shopping.uol.com.br/maquina-de-costura.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="365" ip="274" nf="0" raiz="274">
+		<n>Máquina de Gelo</n>
+		<lnk url="http://xml.shopping.uol.com.br/maquina-de-gelo.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="366" ip="274" nf="0" raiz="274">
+		<n>Máquina de Pão</n>
+		<lnk url="http://xml.shopping.uol.com.br/maquina-de-pao.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="287" ip="274" nf="0" raiz="274">
+		<n>Microondas</n>
+		<lnk url="http://xml.shopping.uol.com.br/microondas.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="367" ip="274" nf="0" raiz="274">
+		<n>Mixer de Alimentos</n>
+		<lnk url="http://xml.shopping.uol.com.br/mixer-de-alimentos.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="1278" ip="274" nf="0" raiz="274">
+		<n>Multiprocessador</n>
+		<lnk url="http://xml.shopping.uol.com.br/multiprocessador.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="288" ip="274" nf="0" raiz="274">
+		<n>Outros Eletrodomésticos</n>
+		<lnk url="http://xml.shopping.uol.com.br/outros-eletrodomesticos.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="369" ip="274" nf="0" raiz="274">
+		<n>Panela Elétrica</n>
+		<lnk url="http://xml.shopping.uol.com.br/panela-eletrica.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="370" ip="274" nf="0" raiz="274">
+		<n>Pipoqueira</n>
+		<lnk url="http://xml.shopping.uol.com.br/pipoqueira.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="372" ip="274" nf="0" raiz="274">
+		<n>Purificador de Água</n>
+		<lnk url="http://xml.shopping.uol.com.br/purificador-de-agua.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="373" ip="274" nf="0" raiz="274">
+		<n>Purificador de Ar</n>
+		<lnk url="http://xml.shopping.uol.com.br/purificador-de-ar.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="290" ip="274" nf="0" raiz="274">
+		<n>Refrigerador</n>
+		<lnk url="http://xml.shopping.uol.com.br/refrigerador.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="291" ip="274" nf="0" raiz="274">
+		<n>Secadora e Centrífuga de Roupas</n>
+		<lnk url="http://xml.shopping.uol.com.br/secadora-e-centrifuga-de-roupas.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="375" ip="274" nf="0" raiz="274">
+		<n>Sorveteira</n>
+		<lnk url="http://xml.shopping.uol.com.br/sorveteira.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="332" ip="274" nf="0" raiz="274">
+		<n>Timer</n>
+		<lnk url="http://xml.shopping.uol.com.br/timer.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="377" ip="274" nf="0" raiz="274">
+		<n>Tostadeira</n>
+		<lnk url="http://xml.shopping.uol.com.br/tostadeira.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="378" ip="274" nf="0" raiz="274">
+		<n>Umidificador</n>
+		<lnk url="http://xml.shopping.uol.com.br/umidificador.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="379" ip="274" nf="0" raiz="274">
+		<n>Vaporizador</n>
+		<lnk url="http://xml.shopping.uol.com.br/vaporizador.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="380" ip="274" nf="0" raiz="274">
+		<n>Ventilador e Circulador</n>
+		<lnk url="http://xml.shopping.uol.com.br/ventilador-e-circulador.html?idtURL=64806"></lnk>
+		</fil>
+		</catr>
+		<catr id="293" nf="42" ip="1" raiz="293">
+		<n>Eletrônicos</n>
+		<lnk url="http://xml.shopping.uol.com.br/eletronicos.html?idtURL=64806"></lnk>
+		<fil id="1330" ip="293" nf="0" raiz="293">
+		<n>Acessórios para Áudio</n>
+		<lnk url="http://xml.shopping.uol.com.br/acessorios-para-audio.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2293" ip="293" nf="0" raiz="293">
+		<n>Acessórios para GPS</n>
+		<lnk url="http://xml.shopping.uol.com.br/acessorios-para-gps.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="1250" ip="293" nf="0" raiz="293">
+		<n>Acessórios para Home Theater</n>
+		<lnk url="http://xml.shopping.uol.com.br/acessorios-para-home-theater.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="1274" ip="293" nf="0" raiz="293">
+		<n>Acessórios para MP3 Player</n>
+		<lnk url="http://xml.shopping.uol.com.br/acessorios-para-mp3-player.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="1331" ip="293" nf="0" raiz="293">
+		<n>Acessórios para Vídeo</n>
+		<lnk url="http://xml.shopping.uol.com.br/acessorios-para-video.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="295" ip="293" nf="0" raiz="293">
+		<n>Agenda Eletrônica</n>
+		<lnk url="http://xml.shopping.uol.com.br/agenda-eletronica.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="296" ip="293" nf="0" raiz="293">
+		<n>Amplificador</n>
+		<lnk url="http://xml.shopping.uol.com.br/amplificador.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="1251" ip="293" nf="0" raiz="293">
+		<n>Amplificador e Módulo para Som Automotivo</n>
+		<lnk url="http://xml.shopping.uol.com.br/amplificador-e-modulo-para-som-automotivo.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="297" ip="293" nf="0" raiz="293">
+		<n>Antena</n>
+		<lnk url="http://xml.shopping.uol.com.br/antena.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2255" ip="293" nf="0" raiz="293">
+		<n>Antena Automotiva</n>
+		<lnk url="http://xml.shopping.uol.com.br/antena-automotiva.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="103" ip="293" nf="0" raiz="293">
+		<n>Auto DVD Player</n>
+		<lnk url="http://xml.shopping.uol.com.br/auto-dvd-player.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="98" ip="293" nf="0" raiz="293">
+		<n>Auto Rádio CD Player</n>
+		<lnk url="http://xml.shopping.uol.com.br/auto-radio-cd-player.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="298" ip="293" nf="0" raiz="293">
+		<n>Bateria e Carregador</n>
+		<lnk url="http://xml.shopping.uol.com.br/bateria-e-carregador.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="299" ip="293" nf="0" raiz="293">
+		<n>Cabo e Adaptador para Áudio e Vídeo</n>
+		<lnk url="http://xml.shopping.uol.com.br/cabo-e-adaptador-para-audio-e-video.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="300" ip="293" nf="0" raiz="293">
+		<n>Caixa Acústica</n>
+		<lnk url="http://xml.shopping.uol.com.br/caixa-acustica.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="301" ip="293" nf="0" raiz="293">
+		<n>Caixa Amplificadora</n>
+		<lnk url="http://xml.shopping.uol.com.br/caixa-amplificadora.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="302" ip="293" nf="0" raiz="293">
+		<n>Calculadora</n>
+		<lnk url="http://xml.shopping.uol.com.br/calculadora.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="1400" ip="293" nf="0" raiz="293">
+		<n>CD Changer e Disqueteira</n>
+		<lnk url="http://xml.shopping.uol.com.br/cd-changer-e-disqueteira.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="304" ip="293" nf="0" raiz="293">
+		<n>Controle Remoto</n>
+		<lnk url="http://xml.shopping.uol.com.br/controle-remoto.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="306" ip="293" nf="0" raiz="293">
+		<n>DVD Player</n>
+		<lnk url="http://xml.shopping.uol.com.br/dvd-player.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="309" ip="293" nf="0" raiz="293">
+		<n>Equipamentos para DJs</n>
+		<lnk url="http://xml.shopping.uol.com.br/equipamentos-para-djs.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="310" ip="293" nf="0" raiz="293">
+		<n>Fone de Ouvido e Headset</n>
+		<lnk url="http://xml.shopping.uol.com.br/fone-de-ouvido-e-headset.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="311" ip="293" nf="0" raiz="293">
+		<n>GPS</n>
+		<lnk url="http://xml.shopping.uol.com.br/gps.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="312" ip="293" nf="0" raiz="293">
+		<n>Gravador Portátil</n>
+		<lnk url="http://xml.shopping.uol.com.br/gravador-portatil.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="313" ip="293" nf="0" raiz="293">
+		<n>Home Theater</n>
+		<lnk url="http://xml.shopping.uol.com.br/home-theater.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="1252" ip="293" nf="0" raiz="293">
+		<n>Kit de Som e Alto-falante para Automóveis</n>
+		<lnk url="http://xml.shopping.uol.com.br/kit-de-som-e-alto-falante-para-automoveis.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="317" ip="293" nf="0" raiz="293">
+		<n>MD Player</n>
+		<lnk url="http://xml.shopping.uol.com.br/md-player.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="318" ip="293" nf="0" raiz="293">
+		<n>Micro e Mini System</n>
+		<lnk url="http://xml.shopping.uol.com.br/micro-e-mini-system.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="319" ip="293" nf="0" raiz="293">
+		<n>Microfone</n>
+		<lnk url="http://xml.shopping.uol.com.br/microfone.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="1328" ip="293" nf="0" raiz="293">
+		<n>Monitor para Auto DVD Player</n>
+		<lnk url="http://xml.shopping.uol.com.br/monitor-para-auto-dvd-player.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="320" ip="293" nf="0" raiz="293">
+		<n>MP3 Player</n>
+		<lnk url="http://xml.shopping.uol.com.br/mp3-player.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="1228" ip="293" nf="0" raiz="293">
+		<n>Outros Acessórios para Som Automotivo</n>
+		<lnk url="http://xml.shopping.uol.com.br/outros-acessorios-para-som-automotivo.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="1275" ip="293" nf="0" raiz="293">
+		<n>Pedestal e Suporte para Caixa Acústica</n>
+		<lnk url="http://xml.shopping.uol.com.br/pedestal-e-suporte-para-caixa-acustica.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="321" ip="293" nf="0" raiz="293">
+		<n>Pilha e Carregador</n>
+		<lnk url="http://xml.shopping.uol.com.br/pilha-e-carregador.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="1332" ip="293" nf="0" raiz="293">
+		<n>Rádio e Rádio Relógio</n>
+		<lnk url="http://xml.shopping.uol.com.br/radio-e-radio-relogio.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="324" ip="293" nf="0" raiz="293">
+		<n>Receiver para Home Theater</n>
+		<lnk url="http://xml.shopping.uol.com.br/receiver-para-home-theater.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="325" ip="293" nf="0" raiz="293">
+		<n>Receptor para TV</n>
+		<lnk url="http://xml.shopping.uol.com.br/receptor-para-tv.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="327" ip="293" nf="0" raiz="293">
+		<n>Retroprojetor</n>
+		<lnk url="http://xml.shopping.uol.com.br/retroprojetor.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="329" ip="293" nf="0" raiz="293">
+		<n>Som Portátil</n>
+		<lnk url="http://xml.shopping.uol.com.br/som-portatil.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="330" ip="293" nf="0" raiz="293">
+		<n>Suporte para TV</n>
+		<lnk url="http://xml.shopping.uol.com.br/suporte-para-tv.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="338" ip="293" nf="0" raiz="293">
+		<n>Toca-fitas Portátil</n>
+		<lnk url="http://xml.shopping.uol.com.br/toca-fitas-portatil.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="335" ip="293" nf="0" raiz="293">
+		<n>TV</n>
+		<lnk url="http://xml.shopping.uol.com.br/tv.html?idtURL=64806"></lnk>
+		</fil>
+		</catr>
+		<catr id="399" nf="76" ip="1" raiz="399">
+		<n>Esporte e Lazer</n>
+		<lnk url="http://xml.shopping.uol.com.br/esporte-e-lazer.html?idtURL=64806"></lnk>
+		<fil id="415" ip="399" nf="0" raiz="399">
+		<n>Acessórios para Bicicletas</n>
+		<lnk url="http://xml.shopping.uol.com.br/acessorios-para-bicicletas.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="402" ip="399" nf="0" raiz="399">
+		<n>Artes Marciais e Lutas</n>
+		<lnk url="http://xml.shopping.uol.com.br/artes-marciais-e-lutas.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="446" ip="399" nf="0" raiz="399">
+		<n>Artigos para Praia e Piscina</n>
+		<lnk url="http://xml.shopping.uol.com.br/artigos-para-praia-e-piscina.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="454" ip="399" nf="0" raiz="399">
+		<n>Artigos para Tênis</n>
+		<lnk url="http://xml.shopping.uol.com.br/artigos-para-tenis.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="405" ip="399" nf="0" raiz="399">
+		<n>Bandeira</n>
+		<lnk url="http://xml.shopping.uol.com.br/bandeira.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2345" ip="399" nf="0" raiz="399">
+		<n>Barraca</n>
+		<lnk url="http://xml.shopping.uol.com.br/barraca.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="406" ip="399" nf="0" raiz="399">
+		<n>Basquete</n>
+		<lnk url="http://xml.shopping.uol.com.br/basquete.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="407" ip="399" nf="0" raiz="399">
+		<n>Beisebol</n>
+		<lnk url="http://xml.shopping.uol.com.br/beisebol.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="408" ip="399" nf="0" raiz="399">
+		<n>Bicicleta</n>
+		<lnk url="http://xml.shopping.uol.com.br/bicicleta.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2362" ip="399" nf="0" raiz="399">
+		<n>Bicicleta Ergométrica</n>
+		<lnk url="http://xml.shopping.uol.com.br/bicicleta-ergometrica.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="1429" ip="399" nf="0" raiz="399">
+		<n>Bicicleta Infantil</n>
+		<lnk url="http://xml.shopping.uol.com.br/bicicleta-infantil.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="409" ip="399" nf="0" raiz="399">
+		<n>Bilhar</n>
+		<lnk url="http://xml.shopping.uol.com.br/bilhar.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="1353" ip="399" nf="0" raiz="399">
+		<n>Biquini e Sunquini</n>
+		<lnk url="http://xml.shopping.uol.com.br/biquini-e-sunquini.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2372" ip="399" nf="0" raiz="399">
+		<n>Biquini e Sunquini Infantil</n>
+		<lnk url="http://xml.shopping.uol.com.br/biquini-e-sunquini-infantil.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="411" ip="399" nf="0" raiz="399">
+		<n>Bumerangue</n>
+		<lnk url="http://xml.shopping.uol.com.br/bumerangue.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="1254" ip="399" nf="0" raiz="399">
+		<n>Bússola</n>
+		<lnk url="http://xml.shopping.uol.com.br/bussola.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="412" ip="399" nf="0" raiz="399">
+		<n>Calçado Esportivo</n>
+		<lnk url="http://xml.shopping.uol.com.br/calcado-esportivo.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2294" ip="399" nf="0" raiz="399">
+		<n>Camisa de Futebol</n>
+		<lnk url="http://xml.shopping.uol.com.br/camisa-de-futebol.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2295" ip="399" nf="0" raiz="399">
+		<n>Camisa de Outros Esportes</n>
+		<lnk url="http://xml.shopping.uol.com.br/camisa-de-outros-esportes.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2350" ip="399" nf="0" raiz="399">
+		<n>Canivete</n>
+		<lnk url="http://xml.shopping.uol.com.br/canivete.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="414" ip="399" nf="0" raiz="399">
+		<n>Canoagem</n>
+		<lnk url="http://xml.shopping.uol.com.br/canoagem.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2347" ip="399" nf="0" raiz="399">
+		<n>Cantil</n>
+		<lnk url="http://xml.shopping.uol.com.br/cantil.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2348" ip="399" nf="0" raiz="399">
+		<n>Colchão Inflável</n>
+		<lnk url="http://xml.shopping.uol.com.br/colchao-inflavel.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="626" ip="399" nf="0" raiz="399">
+		<n>Cronômetro</n>
+		<lnk url="http://xml.shopping.uol.com.br/cronometro.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="1255" ip="399" nf="0" raiz="399">
+		<n>Curvímetro</n>
+		<lnk url="http://xml.shopping.uol.com.br/curvimetro.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="418" ip="399" nf="0" raiz="399">
+		<n>Equitação</n>
+		<lnk url="http://xml.shopping.uol.com.br/equitacao.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="419" ip="399" nf="0" raiz="399">
+		<n>Escalada e Montanhismo</n>
+		<lnk url="http://xml.shopping.uol.com.br/escalada-e-montanhismo.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="421" ip="399" nf="0" raiz="399">
+		<n>Esqui</n>
+		<lnk url="http://xml.shopping.uol.com.br/esqui.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="422" ip="399" nf="0" raiz="399">
+		<n>Esqui Aquático</n>
+		<lnk url="http://xml.shopping.uol.com.br/esqui-aquatico.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2361" ip="399" nf="0" raiz="399">
+		<n>Esteira</n>
+		<lnk url="http://xml.shopping.uol.com.br/esteira.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2401" ip="399" nf="0" raiz="399">
+		<n>Flutuador e Prancha para Natação</n>
+		<lnk url="http://xml.shopping.uol.com.br/flutuador-e-prancha-para-natacao.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="424" ip="399" nf="0" raiz="399">
+		<n>Futebol</n>
+		<lnk url="http://xml.shopping.uol.com.br/futebol.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="425" ip="399" nf="0" raiz="399">
+		<n>Futebol Americano</n>
+		<lnk url="http://xml.shopping.uol.com.br/futebol-americano.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="426" ip="399" nf="0" raiz="399">
+		<n>Golfe</n>
+		<lnk url="http://xml.shopping.uol.com.br/golfe.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="427" ip="399" nf="0" raiz="399">
+		<n>Handebol</n>
+		<lnk url="http://xml.shopping.uol.com.br/handebol.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="428" ip="399" nf="0" raiz="399">
+		<n>Hóquei</n>
+		<lnk url="http://xml.shopping.uol.com.br/hoquei.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="226" ip="399" nf="0" raiz="399">
+		<n>Instrumentos Óticos</n>
+		<lnk url="http://xml.shopping.uol.com.br/instrumentos-oticos.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="429" ip="399" nf="0" raiz="399">
+		<n>Kart</n>
+		<lnk url="http://xml.shopping.uol.com.br/kart.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2346" ip="399" nf="0" raiz="399">
+		<n>Lanterna</n>
+		<lnk url="http://xml.shopping.uol.com.br/lanterna.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="1354" ip="399" nf="0" raiz="399">
+		<n>Maiô</n>
+		<lnk url="http://xml.shopping.uol.com.br/maio.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2396" ip="399" nf="0" raiz="399">
+		<n>Maiô Infantil</n>
+		<lnk url="http://xml.shopping.uol.com.br/maio-infantil.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2439" ip="399" nf="0" raiz="399">
+		<n>Mascote</n>
+		<lnk url="http://xml.shopping.uol.com.br/mascote.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2402" ip="399" nf="0" raiz="399">
+		<n>Meia e Sapatilha para Hidroginástica</n>
+		<lnk url="http://xml.shopping.uol.com.br/meia-e-sapatilha-para-hidroginastica.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="430" ip="399" nf="0" raiz="399">
+		<n>Mergulho e Caça Submarina</n>
+		<lnk url="http://xml.shopping.uol.com.br/mergulho-e-caca-submarina.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="431" ip="399" nf="0" raiz="399">
+		<n>Mochila Esportiva</n>
+		<lnk url="http://xml.shopping.uol.com.br/mochila-esportiva.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="934" ip="399" nf="0" raiz="399">
+		<n>Monitor Cardíaco e Frequencímetro</n>
+		<lnk url="http://xml.shopping.uol.com.br/monitor-cardiaco-e-frequencimetro.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="432" ip="399" nf="0" raiz="399">
+		<n>Motocross</n>
+		<lnk url="http://xml.shopping.uol.com.br/motocross.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="433" ip="399" nf="0" raiz="399">
+		<n>Musculação e Ginástica</n>
+		<lnk url="http://xml.shopping.uol.com.br/musculacao-e-ginastica.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="435" ip="399" nf="0" raiz="399">
+		<n>Náutica</n>
+		<lnk url="http://xml.shopping.uol.com.br/nautica.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2397" ip="399" nf="0" raiz="399">
+		<n>Óculos para Natação</n>
+		<lnk url="http://xml.shopping.uol.com.br/oculos-para-natacao.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="436" ip="399" nf="0" raiz="399">
+		<n>Outros Artigos Esportivos</n>
+		<lnk url="http://xml.shopping.uol.com.br/outros-artigos-esportivos.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="413" ip="399" nf="0" raiz="399">
+		<n>Outros Artigos para Camping</n>
+		<lnk url="http://xml.shopping.uol.com.br/outros-artigos-para-camping.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="434" ip="399" nf="0" raiz="399">
+		<n>Outros Artigos para Natação e Hidroginástica</n>
+		<lnk url="http://xml.shopping.uol.com.br/outros-artigos-para-natacao-e-hidroginastica.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="437" ip="399" nf="0" raiz="399">
+		<n>Paintball</n>
+		<lnk url="http://xml.shopping.uol.com.br/paintball.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2400" ip="399" nf="0" raiz="399">
+		<n>Palmar</n>
+		<lnk url="http://xml.shopping.uol.com.br/palmar.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="440" ip="399" nf="0" raiz="399">
+		<n>Pebolim</n>
+		<lnk url="http://xml.shopping.uol.com.br/pebolim.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="1256" ip="399" nf="0" raiz="399">
+		<n>Pedômetro</n>
+		<lnk url="http://xml.shopping.uol.com.br/pedometro.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="441" ip="399" nf="0" raiz="399">
+		<n>Pesca</n>
+		<lnk url="http://xml.shopping.uol.com.br/pesca.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="442" ip="399" nf="0" raiz="399">
+		<n>Peteca</n>
+		<lnk url="http://xml.shopping.uol.com.br/peteca.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="216" ip="399" nf="0" raiz="399">
+		<n>Piscina</n>
+		<lnk url="http://xml.shopping.uol.com.br/piscina.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2399" ip="399" nf="0" raiz="399">
+		<n>Protetor de Ouvidos para Natação</n>
+		<lnk url="http://xml.shopping.uol.com.br/protetor-de-ouvidos-para-natacao.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="449" ip="399" nf="0" raiz="399">
+		<n>Rodeio</n>
+		<lnk url="http://xml.shopping.uol.com.br/rodeio.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2349" ip="399" nf="0" raiz="399">
+		<n>Saco de Dormir</n>
+		<lnk url="http://xml.shopping.uol.com.br/saco-de-dormir.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="451" ip="399" nf="0" raiz="399">
+		<n>Skate</n>
+		<lnk url="http://xml.shopping.uol.com.br/skate.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="1116" ip="399" nf="0" raiz="399">
+		<n>Squeeze</n>
+		<lnk url="http://xml.shopping.uol.com.br/squeeze.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="1342" ip="399" nf="0" raiz="399">
+		<n>Sunga</n>
+		<lnk url="http://xml.shopping.uol.com.br/sunga.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2373" ip="399" nf="0" raiz="399">
+		<n>Sunga Infantil</n>
+		<lnk url="http://xml.shopping.uol.com.br/sunga-infantil.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="453" ip="399" nf="0" raiz="399">
+		<n>Surf e Bodyboard</n>
+		<lnk url="http://xml.shopping.uol.com.br/surf-e-bodyboard.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="443" ip="399" nf="0" raiz="399">
+		<n>Tênis de Mesa</n>
+		<lnk url="http://xml.shopping.uol.com.br/tenis-de-mesa.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2398" ip="399" nf="0" raiz="399">
+		<n>Touca para Natação</n>
+		<lnk url="http://xml.shopping.uol.com.br/touca-para-natacao.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="457" ip="399" nf="0" raiz="399">
+		<n>Troféu e Medalha</n>
+		<lnk url="http://xml.shopping.uol.com.br/trofeu-e-medalha.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="1430" ip="399" nf="0" raiz="399">
+		<n>Vestuário Esportivo Feminino</n>
+		<lnk url="http://xml.shopping.uol.com.br/vestuario-esportivo-feminino.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="1432" ip="399" nf="0" raiz="399">
+		<n>Vestuário Esportivo Infantil</n>
+		<lnk url="http://xml.shopping.uol.com.br/vestuario-esportivo-infantil.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="1431" ip="399" nf="0" raiz="399">
+		<n>Vestuário Esportivo Masculino</n>
+		<lnk url="http://xml.shopping.uol.com.br/vestuario-esportivo-masculino.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="450" ip="399" nf="0" raiz="399">
+		<n>Vestuário Esportivo Unissex</n>
+		<lnk url="http://xml.shopping.uol.com.br/vestuario-esportivo-unissex.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="459" ip="399" nf="0" raiz="399">
+		<n>Vôlei e Futevolei</n>
+		<lnk url="http://xml.shopping.uol.com.br/volei-e-futevolei.html?idtURL=64806"></lnk>
+		</fil>
+		</catr>
+		<catr id="463" nf="10" ip="1" raiz="463">
+		<n>Flores e Cestas</n>
+		<lnk url="http://xml.shopping.uol.com.br/flores-e-cestas.html?idtURL=64806"></lnk>
+		<fil id="464" ip="463" nf="0" raiz="463">
+		<n>Arranjo de Flores</n>
+		<lnk url="http://xml.shopping.uol.com.br/arranjo-de-flores.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="466" ip="463" nf="0" raiz="463">
+		<n>Bouquet de Flores</n>
+		<lnk url="http://xml.shopping.uol.com.br/bouquet-de-flores.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="467" ip="463" nf="0" raiz="463">
+		<n>Cesta de Café da Manhã</n>
+		<lnk url="http://xml.shopping.uol.com.br/cesta-de-cafe-da-manha.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2328" ip="463" nf="0" raiz="463">
+		<n>Cesta de Queijo ou Vinho</n>
+		<lnk url="http://xml.shopping.uol.com.br/cesta-de-queijo-ou-vinho.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2330" ip="463" nf="0" raiz="463">
+		<n>Cesta Infantil</n>
+		<lnk url="http://xml.shopping.uol.com.br/cesta-infantil.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="1323" ip="463" nf="0" raiz="463">
+		<n>Guirlanda</n>
+		<lnk url="http://xml.shopping.uol.com.br/guirlanda.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2332" ip="463" nf="0" raiz="463">
+		<n>Outras Cestas para Presente</n>
+		<lnk url="http://xml.shopping.uol.com.br/outras-cestas-para-presente.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="1428" ip="463" nf="0" raiz="463">
+		<n>Outros Presentes Especiais</n>
+		<lnk url="http://xml.shopping.uol.com.br/outros-presentes-especiais.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="468" ip="463" nf="0" raiz="463">
+		<n>Vale Presente</n>
+		<lnk url="http://xml.shopping.uol.com.br/vale-presente.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="469" ip="463" nf="0" raiz="463">
+		<n>Vaso Plantado</n>
+		<lnk url="http://xml.shopping.uol.com.br/vaso-plantado.html?idtURL=64806"></lnk>
+		</fil>
+		</catr>
+		<catr id="470" nf="0" ip="1" raiz="470">
+		<n>Games</n>
+		<lnk url="http://xml.shopping.uol.com.br/games.html?idtURL=64806"></lnk>
+		</catr>
+		<catr id="516" nf="66" ip="1" raiz="516">
+		<n>Informática</n>
+		<lnk url="http://xml.shopping.uol.com.br/informatica.html?idtURL=64806"></lnk>
+		<fil id="517" ip="516" nf="0" raiz="516">
+		<n>Acessórios para Cabeamento</n>
+		<lnk url="http://xml.shopping.uol.com.br/acessorios-para-cabeamento.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="519" ip="516" nf="0" raiz="516">
+		<n>Acessórios para Computador</n>
+		<lnk url="http://xml.shopping.uol.com.br/acessorios-para-computador.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="518" ip="516" nf="0" raiz="516">
+		<n>Acessórios para Copiadora</n>
+		<lnk url="http://xml.shopping.uol.com.br/acessorios-para-copiadora.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="521" ip="516" nf="0" raiz="516">
+		<n>Acessórios para Handheld e Palm Top</n>
+		<lnk url="http://xml.shopping.uol.com.br/acessorios-para-handheld-e-palm-top.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="522" ip="516" nf="0" raiz="516">
+		<n>Acessórios para Impressora</n>
+		<lnk url="http://xml.shopping.uol.com.br/acessorios-para-impressora.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="523" ip="516" nf="0" raiz="516">
+		<n>Acessórios para Notebook</n>
+		<lnk url="http://xml.shopping.uol.com.br/acessorios-para-notebook.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="524" ip="516" nf="0" raiz="516">
+		<n>Acessórios para Projetor</n>
+		<lnk url="http://xml.shopping.uol.com.br/acessorios-para-projetor.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="532" ip="516" nf="0" raiz="516">
+		<n>Cabo e Adaptador para Informática</n>
+		<lnk url="http://xml.shopping.uol.com.br/cabo-e-adaptador-para-informatica.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="533" ip="516" nf="0" raiz="516">
+		<n>Caixa de Som para Computador</n>
+		<lnk url="http://xml.shopping.uol.com.br/caixa-de-som-para-computador.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="233" ip="516" nf="0" raiz="516">
+		<n>Câmera IP</n>
+		<lnk url="http://xml.shopping.uol.com.br/camera-ip.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="534" ip="516" nf="0" raiz="516">
+		<n>Caneta para Handheld e Palm Top</n>
+		<lnk url="http://xml.shopping.uol.com.br/caneta-para-handheld-e-palm-top.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="235" ip="516" nf="0" raiz="516">
+		<n>Cartão de Memória</n>
+		<lnk url="http://xml.shopping.uol.com.br/cartao-de-memoria.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="535" ip="516" nf="0" raiz="516">
+		<n>Cartão e Placa PCM CIA</n>
+		<lnk url="http://xml.shopping.uol.com.br/cartao-e-placa-pcm-cia.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="536" ip="516" nf="0" raiz="516">
+		<n>Cartucho para Impressora</n>
+		<lnk url="http://xml.shopping.uol.com.br/cartucho-para-impressora.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="542" ip="516" nf="0" raiz="516">
+		<n>Computador</n>
+		<lnk url="http://xml.shopping.uol.com.br/computador.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="539" ip="516" nf="0" raiz="516">
+		<n>Cooler</n>
+		<lnk url="http://xml.shopping.uol.com.br/cooler.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="540" ip="516" nf="0" raiz="516">
+		<n>Copiadora</n>
+		<lnk url="http://xml.shopping.uol.com.br/copiadora.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="543" ip="516" nf="0" raiz="516">
+		<n>Drive</n>
+		<lnk url="http://xml.shopping.uol.com.br/drive.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="544" ip="516" nf="0" raiz="516">
+		<n>Estabilizador</n>
+		<lnk url="http://xml.shopping.uol.com.br/estabilizador.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="585" ip="516" nf="0" raiz="516">
+		<n>Fonte de Alimentação</n>
+		<lnk url="http://xml.shopping.uol.com.br/fonte-de-alimentacao.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="547" ip="516" nf="0" raiz="516">
+		<n>Fonte para Notebook</n>
+		<lnk url="http://xml.shopping.uol.com.br/fonte-para-notebook.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="548" ip="516" nf="0" raiz="516">
+		<n>Gabinete</n>
+		<lnk url="http://xml.shopping.uol.com.br/gabinete.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="549" ip="516" nf="0" raiz="516">
+		<n>Gaveta para HD</n>
+		<lnk url="http://xml.shopping.uol.com.br/gaveta-para-hd.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="550" ip="516" nf="0" raiz="516">
+		<n>Gravador de CD</n>
+		<lnk url="http://xml.shopping.uol.com.br/gravador-de-cd.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="1299" ip="516" nf="0" raiz="516">
+		<n>Gravador de DVD</n>
+		<lnk url="http://xml.shopping.uol.com.br/gravador-de-dvd.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="577" ip="516" nf="0" raiz="516">
+		<n>Handheld e Palm Top</n>
+		<lnk url="http://xml.shopping.uol.com.br/handheld-e-palm-top.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="551" ip="516" nf="0" raiz="516">
+		<n>HD</n>
+		<lnk url="http://xml.shopping.uol.com.br/hd.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="553" ip="516" nf="0" raiz="516">
+		<n>Hub e Switch</n>
+		<lnk url="http://xml.shopping.uol.com.br/hub-e-switch.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="554" ip="516" nf="0" raiz="516">
+		<n>Impressora e Multifuncional</n>
+		<lnk url="http://xml.shopping.uol.com.br/impressora-e-multifuncional.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="558" ip="516" nf="0" raiz="516">
+		<n>Kit de Limpeza</n>
+		<lnk url="http://xml.shopping.uol.com.br/kit-de-limpeza.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="560" ip="516" nf="0" raiz="516">
+		<n>Leitor de Cartão</n>
+		<lnk url="http://xml.shopping.uol.com.br/leitor-de-cartao.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="563" ip="516" nf="0" raiz="516">
+		<n>Memória</n>
+		<lnk url="http://xml.shopping.uol.com.br/memoria.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="564" ip="516" nf="0" raiz="516">
+		<n>Microfone para Computador</n>
+		<lnk url="http://xml.shopping.uol.com.br/microfone-para-computador.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="565" ip="516" nf="0" raiz="516">
+		<n>Mídia</n>
+		<lnk url="http://xml.shopping.uol.com.br/midia.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2034" ip="516" nf="0" raiz="516">
+		<n>Mochila e Maleta para Notebook</n>
+		<lnk url="http://xml.shopping.uol.com.br/mochila-e-maleta-para-notebook.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="567" ip="516" nf="0" raiz="516">
+		<n>Modem</n>
+		<lnk url="http://xml.shopping.uol.com.br/modem.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="570" ip="516" nf="0" raiz="516">
+		<n>Monitor</n>
+		<lnk url="http://xml.shopping.uol.com.br/monitor.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="572" ip="516" nf="0" raiz="516">
+		<n>Mouse</n>
+		<lnk url="http://xml.shopping.uol.com.br/mouse.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="571" ip="516" nf="0" raiz="516">
+		<n>Mouse Pad</n>
+		<lnk url="http://xml.shopping.uol.com.br/mouse-pad.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2488" ip="516" nf="0" raiz="516">
+		<n>Netbook</n>
+		<lnk url="http://xml.shopping.uol.com.br/netbook.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="1297" ip="516" nf="0" raiz="516">
+		<n>No Break</n>
+		<lnk url="http://xml.shopping.uol.com.br/no-break.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="574" ip="516" nf="0" raiz="516">
+		<n>Notebook</n>
+		<lnk url="http://xml.shopping.uol.com.br/notebook.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="526" ip="516" nf="0" raiz="516">
+		<n>Outros Acessórios para Rede</n>
+		<lnk url="http://xml.shopping.uol.com.br/outros-acessorios-para-rede.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="537" ip="516" nf="0" raiz="516">
+		<n>Outros Componentes</n>
+		<lnk url="http://xml.shopping.uol.com.br/outros-componentes.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="1298" ip="516" nf="0" raiz="516">
+		<n>Outros Equipamentos para Proteção Elétrica</n>
+		<lnk url="http://xml.shopping.uol.com.br/outros-equipamentos-para-protecao-eletrica.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="578" ip="516" nf="0" raiz="516">
+		<n>Outros Periféricos</n>
+		<lnk url="http://xml.shopping.uol.com.br/outros-perifericos.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="566" ip="516" nf="0" raiz="516">
+		<n>Pen Drive</n>
+		<lnk url="http://xml.shopping.uol.com.br/pen-drive.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="580" ip="516" nf="0" raiz="516">
+		<n>Placa de Captura de Vídeo</n>
+		<lnk url="http://xml.shopping.uol.com.br/placa-de-captura-de-video.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="581" ip="516" nf="0" raiz="516">
+		<n>Placa de Rede</n>
+		<lnk url="http://xml.shopping.uol.com.br/placa-de-rede.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="582" ip="516" nf="0" raiz="516">
+		<n>Placa de Som</n>
+		<lnk url="http://xml.shopping.uol.com.br/placa-de-som.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="583" ip="516" nf="0" raiz="516">
+		<n>Placa de Vídeo</n>
+		<lnk url="http://xml.shopping.uol.com.br/placa-de-video.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="584" ip="516" nf="0" raiz="516">
+		<n>Placa-mãe</n>
+		<lnk url="http://xml.shopping.uol.com.br/placa-mae.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="586" ip="516" nf="0" raiz="516">
+		<n>Processador</n>
+		<lnk url="http://xml.shopping.uol.com.br/processador.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="322" ip="516" nf="0" raiz="516">
+		<n>Projetor Multimídia</n>
+		<lnk url="http://xml.shopping.uol.com.br/projetor-multimidia.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="587" ip="516" nf="0" raiz="516">
+		<n>Roteador</n>
+		<lnk url="http://xml.shopping.uol.com.br/roteador.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="588" ip="516" nf="0" raiz="516">
+		<n>Scanner</n>
+		<lnk url="http://xml.shopping.uol.com.br/scanner.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2333" ip="516" nf="0" raiz="516">
+		<n>Scanner de Texto</n>
+		<lnk url="http://xml.shopping.uol.com.br/scanner-de-texto.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="589" ip="516" nf="0" raiz="516">
+		<n>Servidor</n>
+		<lnk url="http://xml.shopping.uol.com.br/servidor.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="590" ip="516" nf="0" raiz="516">
+		<n>Softwares Aplicativos e Utilitários</n>
+		<lnk url="http://xml.shopping.uol.com.br/softwares-aplicativos-e-utilitarios.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="1300" ip="516" nf="0" raiz="516">
+		<n>Softwares de Antivírus e Segurança</n>
+		<lnk url="http://xml.shopping.uol.com.br/softwares-de-antivirus-e-seguranca.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="1301" ip="516" nf="0" raiz="516">
+		<n>Softwares de Sistemas Operacionais</n>
+		<lnk url="http://xml.shopping.uol.com.br/softwares-de-sistemas-operacionais.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="593" ip="516" nf="0" raiz="516">
+		<n>Suprimentos para Impressão</n>
+		<lnk url="http://xml.shopping.uol.com.br/suprimentos-para-impressao.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="594" ip="516" nf="0" raiz="516">
+		<n>Teclado</n>
+		<lnk url="http://xml.shopping.uol.com.br/teclado.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="331" ip="516" nf="0" raiz="516">
+		<n>Tela de Projeção</n>
+		<lnk url="http://xml.shopping.uol.com.br/tela-de-projecao.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="248" ip="516" nf="0" raiz="516">
+		<n>Webcam</n>
+		<lnk url="http://xml.shopping.uol.com.br/webcam.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="557" ip="516" nf="0" raiz="516">
+		<n>Wireless</n>
+		<lnk url="http://xml.shopping.uol.com.br/wireless.html?idtURL=64806"></lnk>
+		</fil>
+		</catr>
+		<catr id="596" nf="39" ip="1" raiz="596">
+		<n>Instrumentos Musicais</n>
+		<lnk url="http://xml.shopping.uol.com.br/instrumentos-musicais.html?idtURL=64806"></lnk>
+		<fil id="598" ip="596" nf="0" raiz="596">
+		<n>Afinador</n>
+		<lnk url="http://xml.shopping.uol.com.br/afinador.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2420" ip="596" nf="0" raiz="596">
+		<n>Baquetas</n>
+		<lnk url="http://xml.shopping.uol.com.br/baquetas.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2243" ip="596" nf="0" raiz="596">
+		<n>Bateria</n>
+		<lnk url="http://xml.shopping.uol.com.br/bateria.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2245" ip="596" nf="0" raiz="596">
+		<n>Bongô</n>
+		<lnk url="http://xml.shopping.uol.com.br/bongo.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="600" ip="596" nf="0" raiz="596">
+		<n>Cabeçote</n>
+		<lnk url="http://xml.shopping.uol.com.br/cabecote.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2232" ip="596" nf="0" raiz="596">
+		<n>Cabo</n>
+		<lnk url="http://xml.shopping.uol.com.br/cabo.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="599" ip="596" nf="0" raiz="596">
+		<n>Capa Instrumental</n>
+		<lnk url="http://xml.shopping.uol.com.br/capa-instrumental.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="601" ip="596" nf="0" raiz="596">
+		<n>Captador</n>
+		<lnk url="http://xml.shopping.uol.com.br/captador.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2303" ip="596" nf="0" raiz="596">
+		<n>Clarinete</n>
+		<lnk url="http://xml.shopping.uol.com.br/clarinete.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="603" ip="596" nf="0" raiz="596">
+		<n>Corda</n>
+		<lnk url="http://xml.shopping.uol.com.br/corda.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2235" ip="596" nf="0" raiz="596">
+		<n>Correia</n>
+		<lnk url="http://xml.shopping.uol.com.br/correia.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="602" ip="596" nf="0" raiz="596">
+		<n>Crossover</n>
+		<lnk url="http://xml.shopping.uol.com.br/crossover.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2233" ip="596" nf="0" raiz="596">
+		<n>Diapasão</n>
+		<lnk url="http://xml.shopping.uol.com.br/diapasao.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="604" ip="596" nf="0" raiz="596">
+		<n>Equalizador</n>
+		<lnk url="http://xml.shopping.uol.com.br/equalizador.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2301" ip="596" nf="0" raiz="596">
+		<n>Flauta</n>
+		<lnk url="http://xml.shopping.uol.com.br/flauta.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2300" ip="596" nf="0" raiz="596">
+		<n>Gaita</n>
+		<lnk url="http://xml.shopping.uol.com.br/gaita.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2237" ip="596" nf="0" raiz="596">
+		<n>Guitarra</n>
+		<lnk url="http://xml.shopping.uol.com.br/guitarra.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="610" ip="596" nf="0" raiz="596">
+		<n>Instrumentos de Teclas</n>
+		<lnk url="http://xml.shopping.uol.com.br/instrumentos-de-teclas.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="611" ip="596" nf="0" raiz="596">
+		<n>Instrumentos Infantis</n>
+		<lnk url="http://xml.shopping.uol.com.br/instrumentos-infantis.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="605" ip="596" nf="0" raiz="596">
+		<n>Mesa de Som</n>
+		<lnk url="http://xml.shopping.uol.com.br/mesa-de-som.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="612" ip="596" nf="0" raiz="596">
+		<n>Metrônomo</n>
+		<lnk url="http://xml.shopping.uol.com.br/metronomo.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="613" ip="596" nf="0" raiz="596">
+		<n>Mixer</n>
+		<lnk url="http://xml.shopping.uol.com.br/mixer.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="597" ip="596" nf="0" raiz="596">
+		<n>Outros Acessórios para Instrumentos Musicais</n>
+		<lnk url="http://xml.shopping.uol.com.br/outros-acessorios-para-instrumentos-musicais.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="606" ip="596" nf="0" raiz="596">
+		<n>Outros Instrumentos de Cordas</n>
+		<lnk url="http://xml.shopping.uol.com.br/outros-instrumentos-de-cordas.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="608" ip="596" nf="0" raiz="596">
+		<n>Outros Instrumentos de Percussão</n>
+		<lnk url="http://xml.shopping.uol.com.br/outros-instrumentos-de-percussao.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="609" ip="596" nf="0" raiz="596">
+		<n>Outros Instrumentos de Sopro</n>
+		<lnk url="http://xml.shopping.uol.com.br/outros-instrumentos-de-sopro.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="614" ip="596" nf="0" raiz="596">
+		<n>Palheta e Porta-palheta</n>
+		<lnk url="http://xml.shopping.uol.com.br/palheta-e-porta-palheta.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2244" ip="596" nf="0" raiz="596">
+		<n>Pandeiro</n>
+		<lnk url="http://xml.shopping.uol.com.br/pandeiro.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="615" ip="596" nf="0" raiz="596">
+		<n>Pedal</n>
+		<lnk url="http://xml.shopping.uol.com.br/pedal.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2238" ip="596" nf="0" raiz="596">
+		<n>Piano</n>
+		<lnk url="http://xml.shopping.uol.com.br/piano.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="616" ip="596" nf="0" raiz="596">
+		<n>Processador de Som</n>
+		<lnk url="http://xml.shopping.uol.com.br/processador-de-som.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2299" ip="596" nf="0" raiz="596">
+		<n>Saxofone</n>
+		<lnk url="http://xml.shopping.uol.com.br/saxofone.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2236" ip="596" nf="0" raiz="596">
+		<n>Semicase para Instrumentos</n>
+		<lnk url="http://xml.shopping.uol.com.br/semicase-para-instrumentos.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2234" ip="596" nf="0" raiz="596">
+		<n>Suporte</n>
+		<lnk url="http://xml.shopping.uol.com.br/suporte.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2302" ip="596" nf="0" raiz="596">
+		<n>Trompete</n>
+		<lnk url="http://xml.shopping.uol.com.br/trompete.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2239" ip="596" nf="0" raiz="596">
+		<n>Viola</n>
+		<lnk url="http://xml.shopping.uol.com.br/viola.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2240" ip="596" nf="0" raiz="596">
+		<n>Violão</n>
+		<lnk url="http://xml.shopping.uol.com.br/violao.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2241" ip="596" nf="0" raiz="596">
+		<n>Violino</n>
+		<lnk url="http://xml.shopping.uol.com.br/violino.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2242" ip="596" nf="0" raiz="596">
+		<n>Violoncelo</n>
+		<lnk url="http://xml.shopping.uol.com.br/violoncelo.html?idtURL=64806"></lnk>
+		</fil>
+		</catr>
+		<catr id="617" nf="19" ip="1" raiz="617">
+		<n>Jóias e Relógios</n>
+		<lnk url="http://xml.shopping.uol.com.br/joias-e-relogios.html?idtURL=64806"></lnk>
+		<fil id="619" ip="617" nf="0" raiz="617">
+		<n>Aliança</n>
+		<lnk url="http://xml.shopping.uol.com.br/alianca.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="620" ip="617" nf="0" raiz="617">
+		<n>Anel</n>
+		<lnk url="http://xml.shopping.uol.com.br/anel.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="622" ip="617" nf="0" raiz="617">
+		<n>Brinco</n>
+		<lnk url="http://xml.shopping.uol.com.br/brinco.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="623" ip="617" nf="0" raiz="617">
+		<n>Broche</n>
+		<lnk url="http://xml.shopping.uol.com.br/broche.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="624" ip="617" nf="0" raiz="617">
+		<n>Colar</n>
+		<lnk url="http://xml.shopping.uol.com.br/colar.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="625" ip="617" nf="0" raiz="617">
+		<n>Conjuntos</n>
+		<lnk url="http://xml.shopping.uol.com.br/conjuntos.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="627" ip="617" nf="0" raiz="617">
+		<n>Escapulário</n>
+		<lnk url="http://xml.shopping.uol.com.br/escapulario.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="628" ip="617" nf="0" raiz="617">
+		<n>Gargantilha</n>
+		<lnk url="http://xml.shopping.uol.com.br/gargantilha.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="630" ip="617" nf="0" raiz="617">
+		<n>Outras Jóias</n>
+		<lnk url="http://xml.shopping.uol.com.br/outras-joias.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="631" ip="617" nf="0" raiz="617">
+		<n>Peça para Montagem de Jóias e Bijuterias</n>
+		<lnk url="http://xml.shopping.uol.com.br/peca-para-montagem-de-joias-e-bijuterias.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2384" ip="617" nf="0" raiz="617">
+		<n>Pedras Preciosas</n>
+		<lnk url="http://xml.shopping.uol.com.br/pedras-preciosas.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="633" ip="617" nf="0" raiz="617">
+		<n>Pingente</n>
+		<lnk url="http://xml.shopping.uol.com.br/pingente.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="721" ip="617" nf="0" raiz="617">
+		<n>Porta-jóias</n>
+		<lnk url="http://xml.shopping.uol.com.br/porta-joias.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="634" ip="617" nf="0" raiz="617">
+		<n>Pulseira</n>
+		<lnk url="http://xml.shopping.uol.com.br/pulseira.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2194" ip="617" nf="0" raiz="617">
+		<n>Relógio de Pulso Feminino</n>
+		<lnk url="http://xml.shopping.uol.com.br/relogio-de-pulso-feminino.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2196" ip="617" nf="0" raiz="617">
+		<n>Relógio de Pulso Infantil</n>
+		<lnk url="http://xml.shopping.uol.com.br/relogio-de-pulso-infantil.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2195" ip="617" nf="0" raiz="617">
+		<n>Relógio de Pulso Masculino</n>
+		<lnk url="http://xml.shopping.uol.com.br/relogio-de-pulso-masculino.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="636" ip="617" nf="0" raiz="617">
+		<n>Relógio de Pulso Unissex</n>
+		<lnk url="http://xml.shopping.uol.com.br/relogio-de-pulso-unissex.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="637" ip="617" nf="0" raiz="617">
+		<n>Tornozeleira</n>
+		<lnk url="http://xml.shopping.uol.com.br/tornozeleira.html?idtURL=64806"></lnk>
+		</fil>
+		</catr>
+		<catr id="831" nf="79" ip="1" raiz="831">
+		<n>Perfumaria e Cosméticos</n>
+		<lnk url="http://xml.shopping.uol.com.br/perfumaria-e-cosmeticos.html?idtURL=64806"></lnk>
+		<fil id="923" ip="831" nf="0" raiz="831">
+		<n>Absorvente</n>
+		<lnk url="http://xml.shopping.uol.com.br/absorvente.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2403" ip="831" nf="0" raiz="831">
+		<n>Água de Colônia</n>
+		<lnk url="http://xml.shopping.uol.com.br/agua-de-colonia.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="833" ip="831" nf="0" raiz="831">
+		<n>Alicate e Cortador de Unha</n>
+		<lnk url="http://xml.shopping.uol.com.br/alicate-e-cortador-de-unha.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="834" ip="831" nf="0" raiz="831">
+		<n>Alisante para o Cabelo</n>
+		<lnk url="http://xml.shopping.uol.com.br/alisante-para-o-cabelo.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2339" ip="831" nf="0" raiz="831">
+		<n>Anti-séptico Bucal</n>
+		<lnk url="http://xml.shopping.uol.com.br/anti-septico-bucal.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="836" ip="831" nf="0" raiz="831">
+		<n>Anti-séptico para os Pés</n>
+		<lnk url="http://xml.shopping.uol.com.br/anti-septico-para-os-pes.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="835" ip="831" nf="0" raiz="831">
+		<n>Antiidade e Anti-rugas</n>
+		<lnk url="http://xml.shopping.uol.com.br/antiidade-e-anti-rugas.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="1265" ip="831" nf="0" raiz="831">
+		<n>Aparador de Pêlos Elétrico</n>
+		<lnk url="http://xml.shopping.uol.com.br/aparador-de-pelos-eletrico.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="837" ip="831" nf="0" raiz="831">
+		<n>Aparelho para Barbear</n>
+		<lnk url="http://xml.shopping.uol.com.br/aparelho-para-barbear.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="913" ip="831" nf="0" raiz="831">
+		<n>Barbeador Elétrico</n>
+		<lnk url="http://xml.shopping.uol.com.br/barbeador-eletrico.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="839" ip="831" nf="0" raiz="831">
+		<n>Base e Corretivo</n>
+		<lnk url="http://xml.shopping.uol.com.br/base-e-corretivo.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="840" ip="831" nf="0" raiz="831">
+		<n>Batom, Lápis e Protetor Labial</n>
+		<lnk url="http://xml.shopping.uol.com.br/batom-lapis-e-protetor-labial.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="876" ip="831" nf="0" raiz="831">
+		<n>Blush</n>
+		<lnk url="http://xml.shopping.uol.com.br/blush.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="842" ip="831" nf="0" raiz="831">
+		<n>Bronzeador</n>
+		<lnk url="http://xml.shopping.uol.com.br/bronzeador.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="843" ip="831" nf="0" raiz="831">
+		<n>Cargas para Aparelho de Barbear</n>
+		<lnk url="http://xml.shopping.uol.com.br/cargas-para-aparelho-de-barbear.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="938" ip="831" nf="0" raiz="831">
+		<n>Chapa</n>
+		<lnk url="http://xml.shopping.uol.com.br/chapa.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="844" ip="831" nf="0" raiz="831">
+		<n>Condicionador</n>
+		<lnk url="http://xml.shopping.uol.com.br/condicionador.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2340" ip="831" nf="0" raiz="831">
+		<n>Creme Dental</n>
+		<lnk url="http://xml.shopping.uol.com.br/creme-dental.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="846" ip="831" nf="0" raiz="831">
+		<n>Creme e Gel Antiestria</n>
+		<lnk url="http://xml.shopping.uol.com.br/creme-e-gel-antiestria.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="849" ip="831" nf="0" raiz="831">
+		<n>Creme Firmador</n>
+		<lnk url="http://xml.shopping.uol.com.br/creme-firmador.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2248" ip="831" nf="0" raiz="831">
+		<n>Creme para Pentear</n>
+		<lnk url="http://xml.shopping.uol.com.br/creme-para-pentear.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="852" ip="831" nf="0" raiz="831">
+		<n>Creme Redutor e Anticelulite</n>
+		<lnk url="http://xml.shopping.uol.com.br/creme-redutor-e-anticelulite.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="845" ip="831" nf="0" raiz="831">
+		<n>Creme, Gel e Espuma para Barbear</n>
+		<lnk url="http://xml.shopping.uol.com.br/creme-gel-e-espuma-para-barbear.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="850" ip="831" nf="0" raiz="831">
+		<n>Cremes para Mãos e Pés</n>
+		<lnk url="http://xml.shopping.uol.com.br/cremes-para-maos-e-pes.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="851" ip="831" nf="0" raiz="831">
+		<n>Cremes para os Olhos</n>
+		<lnk url="http://xml.shopping.uol.com.br/cremes-para-os-olhos.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="853" ip="831" nf="0" raiz="831">
+		<n>Delineador para Olhos</n>
+		<lnk url="http://xml.shopping.uol.com.br/delineador-para-olhos.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="854" ip="831" nf="0" raiz="831">
+		<n>Demaquilante</n>
+		<lnk url="http://xml.shopping.uol.com.br/demaquilante.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="917" ip="831" nf="0" raiz="831">
+		<n>Depilador Elétrico</n>
+		<lnk url="http://xml.shopping.uol.com.br/depilador-eletrico.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="856" ip="831" nf="0" raiz="831">
+		<n>Desodorante</n>
+		<lnk url="http://xml.shopping.uol.com.br/desodorante.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="1259" ip="831" nf="0" raiz="831">
+		<n>Escova Dental</n>
+		<lnk url="http://xml.shopping.uol.com.br/escova-dental.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="857" ip="831" nf="0" raiz="831">
+		<n>Escova e Pente</n>
+		<lnk url="http://xml.shopping.uol.com.br/escova-e-pente.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="858" ip="831" nf="0" raiz="831">
+		<n>Esfoliante Corporal</n>
+		<lnk url="http://xml.shopping.uol.com.br/esfoliante-corporal.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="859" ip="831" nf="0" raiz="831">
+		<n>Esfoliante Facial</n>
+		<lnk url="http://xml.shopping.uol.com.br/esfoliante-facial.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="860" ip="831" nf="0" raiz="831">
+		<n>Esmalte</n>
+		<lnk url="http://xml.shopping.uol.com.br/esmalte.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="861" ip="831" nf="0" raiz="831">
+		<n>Esponja para Banho</n>
+		<lnk url="http://xml.shopping.uol.com.br/esponja-para-banho.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="862" ip="831" nf="0" raiz="831">
+		<n>Esponja para Maquiagem</n>
+		<lnk url="http://xml.shopping.uol.com.br/esponja-para-maquiagem.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="1260" ip="831" nf="0" raiz="831">
+		<n>Fio Dental</n>
+		<lnk url="http://xml.shopping.uol.com.br/fio-dental.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="864" ip="831" nf="0" raiz="831">
+		<n>Gel e Mousse para o Cabelo</n>
+		<lnk url="http://xml.shopping.uol.com.br/gel-e-mousse-para-o-cabelo.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="865" ip="831" nf="0" raiz="831">
+		<n>Hidratante e Loção Corporal</n>
+		<lnk url="http://xml.shopping.uol.com.br/hidratante-e-locao-corporal.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="868" ip="831" nf="0" raiz="831">
+		<n>Kit de Maquiagem</n>
+		<lnk url="http://xml.shopping.uol.com.br/kit-de-maquiagem.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2409" ip="831" nf="0" raiz="831">
+		<n>Kit e Estojo de Perfume</n>
+		<lnk url="http://xml.shopping.uol.com.br/kit-e-estojo-de-perfume.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2395" ip="831" nf="0" raiz="831">
+		<n>Lápis para Olhos e Sombrancelhas</n>
+		<lnk url="http://xml.shopping.uol.com.br/lapis-para-olhos-e-sombrancelhas.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="870" ip="831" nf="0" raiz="831">
+		<n>Loção e Hidratante Facial</n>
+		<lnk url="http://xml.shopping.uol.com.br/locao-e-hidratante-facial.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="1333" ip="831" nf="0" raiz="831">
+		<n>Máquina de Cortar Cabelos</n>
+		<lnk url="http://xml.shopping.uol.com.br/maquina-de-cortar-cabelos.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="848" ip="831" nf="0" raiz="831">
+		<n>Máscara e Hidratante Capilar</n>
+		<lnk url="http://xml.shopping.uol.com.br/mascara-e-hidratante-capilar.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="872" ip="831" nf="0" raiz="831">
+		<n>Máscara Facial</n>
+		<lnk url="http://xml.shopping.uol.com.br/mascara-facial.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="1231" ip="831" nf="0" raiz="831">
+		<n>Modelador de Cabelos</n>
+		<lnk url="http://xml.shopping.uol.com.br/modelador-de-cabelos.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="873" ip="831" nf="0" raiz="831">
+		<n>Óleo Corporal</n>
+		<lnk url="http://xml.shopping.uol.com.br/oleo-corporal.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="874" ip="831" nf="0" raiz="831">
+		<n>Óleo e Gel para Banho</n>
+		<lnk url="http://xml.shopping.uol.com.br/oleo-e-gel-para-banho.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="927" ip="831" nf="0" raiz="831">
+		<n>Outros Produtos para Banho</n>
+		<lnk url="http://xml.shopping.uol.com.br/outros-produtos-para-banho.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="875" ip="831" nf="0" raiz="831">
+		<n>Outros Produtos para Cabelos</n>
+		<lnk url="http://xml.shopping.uol.com.br/outros-produtos-para-cabelos.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="866" ip="831" nf="0" raiz="831">
+		<n>Outros Produtos para Higiene Bucal</n>
+		<lnk url="http://xml.shopping.uol.com.br/outros-produtos-para-higiene-bucal.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="867" ip="831" nf="0" raiz="831">
+		<n>Outros Produtos para Higiene Pessoal</n>
+		<lnk url="http://xml.shopping.uol.com.br/outros-produtos-para-higiene-pessoal.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="869" ip="831" nf="0" raiz="831">
+		<n>Outros Produtos para Mãos e Pés</n>
+		<lnk url="http://xml.shopping.uol.com.br/outros-produtos-para-maos-e-pes.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="832" ip="831" nf="0" raiz="831">
+		<n>Outros Produtos para Maquiagem</n>
+		<lnk url="http://xml.shopping.uol.com.br/outros-produtos-para-maquiagem.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="877" ip="831" nf="0" raiz="831">
+		<n>Pedra e Escova para os Pés</n>
+		<lnk url="http://xml.shopping.uol.com.br/pedra-e-escova-para-os-pes.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="878" ip="831" nf="0" raiz="831">
+		<n>Perfume</n>
+		<lnk url="http://xml.shopping.uol.com.br/perfume.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2044" ip="831" nf="0" raiz="831">
+		<n>Perfume Contratipo</n>
+		<lnk url="http://xml.shopping.uol.com.br/perfume-contratipo.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="937" ip="831" nf="0" raiz="831">
+		<n>Peruca e Aplique</n>
+		<lnk url="http://xml.shopping.uol.com.br/peruca-e-aplique.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="880" ip="831" nf="0" raiz="831">
+		<n>Pincel</n>
+		<lnk url="http://xml.shopping.uol.com.br/pincel.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="882" ip="831" nf="0" raiz="831">
+		<n>Pó Facial e Pancake</n>
+		<lnk url="http://xml.shopping.uol.com.br/po-facial-e-pancake.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="883" ip="831" nf="0" raiz="831">
+		<n>Pós-barba</n>
+		<lnk url="http://xml.shopping.uol.com.br/pos-barba.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="1397" ip="831" nf="0" raiz="831">
+		<n>Pós-sol</n>
+		<lnk url="http://xml.shopping.uol.com.br/pos-sol.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="886" ip="831" nf="0" raiz="831">
+		<n>Produtos para Corpo e Rosto Masculinos</n>
+		<lnk url="http://xml.shopping.uol.com.br/produtos-para-corpo-e-rosto-masculinos.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="855" ip="831" nf="0" raiz="831">
+		<n>Produtos para Depilação</n>
+		<lnk url="http://xml.shopping.uol.com.br/produtos-para-depilacao.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="887" ip="831" nf="0" raiz="831">
+		<n>Protetor Solar</n>
+		<lnk url="http://xml.shopping.uol.com.br/protetor-solar.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="888" ip="831" nf="0" raiz="831">
+		<n>Removedor e Acetona</n>
+		<lnk url="http://xml.shopping.uol.com.br/removedor-e-acetona.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="889" ip="831" nf="0" raiz="831">
+		<n>Repelente</n>
+		<lnk url="http://xml.shopping.uol.com.br/repelente.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2394" ip="831" nf="0" raiz="831">
+		<n>Rímel e Máscara para Cílios</n>
+		<lnk url="http://xml.shopping.uol.com.br/rimel-e-mascara-para-cilios.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="890" ip="831" nf="0" raiz="831">
+		<n>Sabonete</n>
+		<lnk url="http://xml.shopping.uol.com.br/sabonete.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="1258" ip="831" nf="0" raiz="831">
+		<n>Sauna Facial</n>
+		<lnk url="http://xml.shopping.uol.com.br/sauna-facial.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="948" ip="831" nf="0" raiz="831">
+		<n>Secador de Cabelo</n>
+		<lnk url="http://xml.shopping.uol.com.br/secador-de-cabelo.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="895" ip="831" nf="0" raiz="831">
+		<n>Shampoo</n>
+		<lnk url="http://xml.shopping.uol.com.br/shampoo.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="891" ip="831" nf="0" raiz="831">
+		<n>Sombra</n>
+		<lnk url="http://xml.shopping.uol.com.br/sombra.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="949" ip="831" nf="0" raiz="831">
+		<n>Tesoura de Cabelo</n>
+		<lnk url="http://xml.shopping.uol.com.br/tesoura-de-cabelo.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="892" ip="831" nf="0" raiz="831">
+		<n>Tintura para Cabelo</n>
+		<lnk url="http://xml.shopping.uol.com.br/tintura-para-cabelo.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="893" ip="831" nf="0" raiz="831">
+		<n>Tônico e Loção Capilar</n>
+		<lnk url="http://xml.shopping.uol.com.br/tonico-e-locao-capilar.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="847" ip="831" nf="0" raiz="831">
+		<n>Tônico, Adstringente e Limpeza Facial</n>
+		<lnk url="http://xml.shopping.uol.com.br/tonico-adstringente-e-limpeza-facial.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="894" ip="831" nf="0" raiz="831">
+		<n>Tratamento para o Rosto</n>
+		<lnk url="http://xml.shopping.uol.com.br/tratamento-para-o-rosto.html?idtURL=64806"></lnk>
+		</fil>
+		</catr>
+		<catr id="896" nf="17" ip="1" raiz="896">
+		<n>Pet Shop</n>
+		<lnk url="http://xml.shopping.uol.com.br/pet-shop.html?idtURL=64806"></lnk>
+		<fil id="2305" ip="896" nf="0" raiz="896">
+		<n>Alimentação para Aves</n>
+		<lnk url="http://xml.shopping.uol.com.br/alimentacao-para-aves.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2306" ip="896" nf="0" raiz="896">
+		<n>Alimentação para Cães</n>
+		<lnk url="http://xml.shopping.uol.com.br/alimentacao-para-caes.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2309" ip="896" nf="0" raiz="896">
+		<n>Alimentação para Gatos</n>
+		<lnk url="http://xml.shopping.uol.com.br/alimentacao-para-gatos.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2310" ip="896" nf="0" raiz="896">
+		<n>Alimentação para Peixes</n>
+		<lnk url="http://xml.shopping.uol.com.br/alimentacao-para-peixes.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2312" ip="896" nf="0" raiz="896">
+		<n>Alimentação para Répteis</n>
+		<lnk url="http://xml.shopping.uol.com.br/alimentacao-para-repteis.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="899" ip="896" nf="0" raiz="896">
+		<n>Artigos Diversos para Aves</n>
+		<lnk url="http://xml.shopping.uol.com.br/artigos-diversos-para-aves.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="900" ip="896" nf="0" raiz="896">
+		<n>Artigos Diversos para Cães</n>
+		<lnk url="http://xml.shopping.uol.com.br/artigos-diversos-para-caes.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="903" ip="896" nf="0" raiz="896">
+		<n>Artigos Diversos para Gatos</n>
+		<lnk url="http://xml.shopping.uol.com.br/artigos-diversos-para-gatos.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="904" ip="896" nf="0" raiz="896">
+		<n>Artigos Diversos para Outros Animais</n>
+		<lnk url="http://xml.shopping.uol.com.br/artigos-diversos-para-outros-animais.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="905" ip="896" nf="0" raiz="896">
+		<n>Artigos Diversos para Peixes</n>
+		<lnk url="http://xml.shopping.uol.com.br/artigos-diversos-para-peixes.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="906" ip="896" nf="0" raiz="896">
+		<n>Artigos Diversos para Pequenos Mamíferos</n>
+		<lnk url="http://xml.shopping.uol.com.br/artigos-diversos-para-pequenos-mamiferos.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2035" ip="896" nf="0" raiz="896">
+		<n>Bolsa e Caixa para Transporte de Animais</n>
+		<lnk url="http://xml.shopping.uol.com.br/bolsa-e-caixa-para-transporte-de-animais.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2314" ip="896" nf="0" raiz="896">
+		<n>Brinquedo para Animais</n>
+		<lnk url="http://xml.shopping.uol.com.br/brinquedo-para-animais.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="908" ip="896" nf="0" raiz="896">
+		<n>Equipamento Veterinário</n>
+		<lnk url="http://xml.shopping.uol.com.br/equipamento-veterinario.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2313" ip="896" nf="0" raiz="896">
+		<n>Higiene para Animais</n>
+		<lnk url="http://xml.shopping.uol.com.br/higiene-para-animais.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="909" ip="896" nf="0" raiz="896">
+		<n>Medicamento e Suplemento para Animais</n>
+		<lnk url="http://xml.shopping.uol.com.br/medicamento-e-suplemento-para-animais.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2315" ip="896" nf="0" raiz="896">
+		<n>Roupa para Animais</n>
+		<lnk url="http://xml.shopping.uol.com.br/roupa-para-animais.html?idtURL=64806"></lnk>
+		</fil>
+		</catr>
+		<catr id="910" nf="30" ip="1" raiz="910">
+		<n>Saúde</n>
+		<lnk url="http://xml.shopping.uol.com.br/saude.html?idtURL=64806"></lnk>
+		<fil id="1261" ip="910" nf="0" raiz="910">
+		<n>Aparelho de Pressão Digital</n>
+		<lnk url="http://xml.shopping.uol.com.br/aparelho-de-pressao-digital.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="1262" ip="910" nf="0" raiz="910">
+		<n>Balança</n>
+		<lnk url="http://xml.shopping.uol.com.br/balanca.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="1334" ip="910" nf="0" raiz="910">
+		<n>Cadeira de Rodas</n>
+		<lnk url="http://xml.shopping.uol.com.br/cadeira-de-rodas.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2411" ip="910" nf="0" raiz="910">
+		<n>Caneleira</n>
+		<lnk url="http://xml.shopping.uol.com.br/caneleira.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2355" ip="910" nf="0" raiz="910">
+		<n>Cotoveleira</n>
+		<lnk url="http://xml.shopping.uol.com.br/cotoveleira.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="916" ip="910" nf="0" raiz="910">
+		<n>Cuidados e Terapias</n>
+		<lnk url="http://xml.shopping.uol.com.br/cuidados-e-terapias.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="919" ip="910" nf="0" raiz="910">
+		<n>Emagrecedor</n>
+		<lnk url="http://xml.shopping.uol.com.br/emagrecedor.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="920" ip="910" nf="0" raiz="910">
+		<n>Equipamentos Médicos Hospitalares</n>
+		<lnk url="http://xml.shopping.uol.com.br/equipamentos-medicos-hospitalares.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="921" ip="910" nf="0" raiz="910">
+		<n>Equipamentos para Fisioterapia</n>
+		<lnk url="http://xml.shopping.uol.com.br/equipamentos-para-fisioterapia.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="925" ip="910" nf="0" raiz="910">
+		<n>Inalador</n>
+		<lnk url="http://xml.shopping.uol.com.br/inalador.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="926" ip="910" nf="0" raiz="910">
+		<n>Infravermelho</n>
+		<lnk url="http://xml.shopping.uol.com.br/infravermelho.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="1264" ip="910" nf="0" raiz="910">
+		<n>Irrigador Oral</n>
+		<lnk url="http://xml.shopping.uol.com.br/irrigador-oral.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2354" ip="910" nf="0" raiz="910">
+		<n>Joelheira e Tornozeleira</n>
+		<lnk url="http://xml.shopping.uol.com.br/joelheira-e-tornozeleira.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="928" ip="910" nf="0" raiz="910">
+		<n>Lentes de Contato</n>
+		<lnk url="http://xml.shopping.uol.com.br/lentes-de-contato.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="930" ip="910" nf="0" raiz="910">
+		<n>Massageador</n>
+		<lnk url="http://xml.shopping.uol.com.br/massageador.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="931" ip="910" nf="0" raiz="910">
+		<n>Medicamentos</n>
+		<lnk url="http://xml.shopping.uol.com.br/medicamentos.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="933" ip="910" nf="0" raiz="910">
+		<n>Medidor de Gordura</n>
+		<lnk url="http://xml.shopping.uol.com.br/medidor-de-gordura.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2412" ip="910" nf="0" raiz="910">
+		<n>Munhequeira</n>
+		<lnk url="http://xml.shopping.uol.com.br/munhequeira.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="935" ip="910" nf="0" raiz="910">
+		<n>Óculos de Grau</n>
+		<lnk url="http://xml.shopping.uol.com.br/oculos-de-grau.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="936" ip="910" nf="0" raiz="910">
+		<n>Outros Artigos de Saúde</n>
+		<lnk url="http://xml.shopping.uol.com.br/outros-artigos-de-saude.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="939" ip="910" nf="0" raiz="910">
+		<n>Preservativo e Contraceptivo</n>
+		<lnk url="http://xml.shopping.uol.com.br/preservativo-e-contraceptivo.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="940" ip="910" nf="0" raiz="910">
+		<n>Primeiros Socorros</n>
+		<lnk url="http://xml.shopping.uol.com.br/primeiros-socorros.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="943" ip="910" nf="0" raiz="910">
+		<n>Produto Ortopédico</n>
+		<lnk url="http://xml.shopping.uol.com.br/produto-ortopedico.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="946" ip="910" nf="0" raiz="910">
+		<n>Produto Térmico</n>
+		<lnk url="http://xml.shopping.uol.com.br/produto-termico.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="944" ip="910" nf="0" raiz="910">
+		<n>Produtos para Alérgicos</n>
+		<lnk url="http://xml.shopping.uol.com.br/produtos-para-alergicos.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="945" ip="910" nf="0" raiz="910">
+		<n>Produtos para Diabéticos</n>
+		<lnk url="http://xml.shopping.uol.com.br/produtos-para-diabeticos.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="326" ip="910" nf="0" raiz="910">
+		<n>Repelente Eletrônico</n>
+		<lnk url="http://xml.shopping.uol.com.br/repelente-eletronico.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="45" ip="910" nf="0" raiz="910">
+		<n>Suplementos e Complementos Nutricionais</n>
+		<lnk url="http://xml.shopping.uol.com.br/suplementos-e-complementos-nutricionais.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="1279" ip="910" nf="0" raiz="910">
+		<n>Terapia do Sono</n>
+		<lnk url="http://xml.shopping.uol.com.br/terapia-do-sono.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="1263" ip="910" nf="0" raiz="910">
+		<n>Termômetro</n>
+		<lnk url="http://xml.shopping.uol.com.br/termometro.html?idtURL=64806"></lnk>
+		</fil>
+		</catr>
+		<catr id="381" nf="22" ip="1" raiz="381">
+		<n>Sex Shop</n>
+		<lnk url="http://xml.shopping.uol.com.br/sex-shop.html?idtURL=64806"></lnk>
+		<fil id="2222" ip="381" nf="0" raiz="381">
+		<n>Algema</n>
+		<lnk url="http://xml.shopping.uol.com.br/algema.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2223" ip="381" nf="0" raiz="381">
+		<n>Anel Peniano</n>
+		<lnk url="http://xml.shopping.uol.com.br/anel-peniano.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2224" ip="381" nf="0" raiz="381">
+		<n>Bomba e Desenvolvedor Peniano</n>
+		<lnk url="http://xml.shopping.uol.com.br/bomba-e-desenvolvedor-peniano.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="383" ip="381" nf="0" raiz="381">
+		<n>Boneco Inflável Erótico</n>
+		<lnk url="http://xml.shopping.uol.com.br/boneco-inflavel-erotico.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="384" ip="381" nf="0" raiz="381">
+		<n>Brinquedo Erótico</n>
+		<lnk url="http://xml.shopping.uol.com.br/brinquedo-erotico.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2231" ip="381" nf="0" raiz="381">
+		<n>Cartão Erótico</n>
+		<lnk url="http://xml.shopping.uol.com.br/cartao-erotico.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2226" ip="381" nf="0" raiz="381">
+		<n>Comestível Erótico</n>
+		<lnk url="http://xml.shopping.uol.com.br/comestivel-erotico.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="385" ip="381" nf="0" raiz="381">
+		<n>Cosmético Erótico</n>
+		<lnk url="http://xml.shopping.uol.com.br/cosmetico-erotico.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="389" ip="381" nf="0" raiz="381">
+		<n>Filme Erótico</n>
+		<lnk url="http://xml.shopping.uol.com.br/filme-erotico.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2228" ip="381" nf="0" raiz="381">
+		<n>Jogo Erótico</n>
+		<lnk url="http://xml.shopping.uol.com.br/jogo-erotico.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="391" ip="381" nf="0" raiz="381">
+		<n>Kit Erótico</n>
+		<lnk url="http://xml.shopping.uol.com.br/kit-erotico.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="1202" ip="381" nf="0" raiz="381">
+		<n>Lingerie e Fantasia Erótica Feminina</n>
+		<lnk url="http://xml.shopping.uol.com.br/lingerie-e-fantasia-erotica-feminina.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="1203" ip="381" nf="0" raiz="381">
+		<n>Lingerie e Fantasia Erótica Masculina</n>
+		<lnk url="http://xml.shopping.uol.com.br/lingerie-e-fantasia-erotica-masculina.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="393" ip="381" nf="0" raiz="381">
+		<n>Livro Erótico</n>
+		<lnk url="http://xml.shopping.uol.com.br/livro-erotico.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2229" ip="381" nf="0" raiz="381">
+		<n>Massageador Erótico</n>
+		<lnk url="http://xml.shopping.uol.com.br/massageador-erotico.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="382" ip="381" nf="0" raiz="381">
+		<n>Outros Artigos Eróticos</n>
+		<lnk url="http://xml.shopping.uol.com.br/outros-artigos-eroticos.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="398" ip="381" nf="0" raiz="381">
+		<n>Pênis e Vibrador</n>
+		<lnk url="http://xml.shopping.uol.com.br/penis-e-vibrador.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2227" ip="381" nf="0" raiz="381">
+		<n>Plug Erótico</n>
+		<lnk url="http://xml.shopping.uol.com.br/plug-erotico.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="2225" ip="381" nf="0" raiz="381">
+		<n>Pompoarismo</n>
+		<lnk url="http://xml.shopping.uol.com.br/pompoarismo.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="396" ip="381" nf="0" raiz="381">
+		<n>Preservativo</n>
+		<lnk url="http://xml.shopping.uol.com.br/preservativo.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="397" ip="381" nf="0" raiz="381">
+		<n>Sadomasoquismo</n>
+		<lnk url="http://xml.shopping.uol.com.br/sadomasoquismo.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="395" ip="381" nf="0" raiz="381">
+		<n>Vagina, Boca e Anus</n>
+		<lnk url="http://xml.shopping.uol.com.br/vagina-boca-e-anus.html?idtURL=64806"></lnk>
+		</fil>
+		</catr>
+		<catr id="1032" nf="7" ip="1" raiz="1032">
+		<n>Tabacaria</n>
+		<lnk url="http://xml.shopping.uol.com.br/tabacaria.html?idtURL=64806"></lnk>
+		<fil id="2297" ip="1032" nf="0" raiz="1032">
+		<n>Acessórios para Narguilé</n>
+		<lnk url="http://xml.shopping.uol.com.br/acessorios-para-narguile.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="1034" ip="1032" nf="0" raiz="1032">
+		<n>Charuto</n>
+		<lnk url="http://xml.shopping.uol.com.br/charuto.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="1035" ip="1032" nf="0" raiz="1032">
+		<n>Cigarrilha</n>
+		<lnk url="http://xml.shopping.uol.com.br/cigarrilha.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="1036" ip="1032" nf="0" raiz="1032">
+		<n>Cigarro</n>
+		<lnk url="http://xml.shopping.uol.com.br/cigarro.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="1038" ip="1032" nf="0" raiz="1032">
+		<n>Fumo</n>
+		<lnk url="http://xml.shopping.uol.com.br/fumo.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="1042" ip="1032" nf="0" raiz="1032">
+		<n>Isqueiro</n>
+		<lnk url="http://xml.shopping.uol.com.br/isqueiro.html?idtURL=64806"></lnk>
+		</fil>
+		<fil id="1209" ip="1032" nf="0" raiz="1032">
+		<n>Narguilé</n>
+		<lnk url="http://xml.shopping.uol.com.br/narguile.html?idtURL=64806"></lnk>
+		</fil>
+		</catr>
+		<catm id="1909124" nf="0">
+			<n><![CDATA[Câmera Digital Sony Alpha DSLR-A230 10.2 Megapixels]]></n>
+			<lnk url="http://xml.shopping.uol.com.br/camera-digital-sony-alpha-dslr-a230-10-2-megapixels_1909124.html?idtURL=64806" />
+			<img><scr url="http://image.shopping.uol.com.br/100x100/product/00/01/90/91/1909124.jpg" /></img>
+		</catm>
+		<catm id="1872500" nf="0">
+			<n><![CDATA[Tênis Nike WMNS Air Max Spear Unissex]]></n>
+			<lnk url="http://xml.shopping.uol.com.br/tenis-nike-wmns-air-max-spear-unissex_1872500.html?idtURL=64806" />
+			<img><scr url="http://image.shopping.uol.com.br/100x100/product/00/01/87/25/1872500.jpg" /></img>
+		</catm>
+		<catm id="1953406" nf="0">
+		<n><![CDATA[Celular Vaic E71 MP10 Desbloqueado]]></n>
+		<lnk url="http://xml.shopping.uol.com.br/celular-vaic-e71-mp10-desbloqueado_1953406.html?idtURL=64806" />
+		<img><scr url="http://image.shopping.uol.com.br/100x100/product/00/01/95/34/1953406.jpg" /></img>
+		</catm>
+		<catm id="1909129" nf="0">
+		<n><![CDATA[Câmera Digital Sony Alpha DSLR-A330 10.2 Megapixels]]></n>
+		<lnk url="http://xml.shopping.uol.com.br/camera-digital-sony-alpha-dslr-a330-10-2-megapixels_1909129.html?idtURL=64806" />
+		<img><scr url="http://image.shopping.uol.com.br/100x100/product/00/01/90/91/1909129.jpg" /></img>
+		</catm>
+		<catm id="1964891" nf="0">
+		<n><![CDATA[Câmera Digital Sony Cyber-shot DSC-W320 14.1 Megapixels]]></n>
+		<lnk url="http://xml.shopping.uol.com.br/camera-digital-sony-cyber-shot-dsc-w320-14-1-megapixels_1964891.html?idtURL=64806" />
+		<img><scr url="http://image.shopping.uol.com.br/100x100/product/00/01/96/48/1964891.jpg" /></img>
+		</catm>
+		<catm id="1874717" nf="0">
+		<n><![CDATA[Câmera Digital Sony Cyber-shot DSC-S930 10.1 Megapixels]]></n>
+		<lnk url="http://xml.shopping.uol.com.br/camera-digital-sony-cyber-shot-dsc-s930-10-1-megapixels_1874717.html?idtURL=64806" />
+		<img><scr url="http://image.shopping.uol.com.br/100x100/product/00/01/87/47/1874717.jpg" /></img>
+		</catm>
+		<catm id="2123919" nf="0">
+		<n><![CDATA[TV Portátil Tectoy TDP-200 3,5" LCD]]></n>
+		<lnk url="http://xml.shopping.uol.com.br/tv-portatil-tectoy-tdp-200-3-5-lcd_2123919.html?idtURL=64806" />
+		<img><scr url="http://image.shopping.uol.com.br/100x100/product/00/02/12/39/2123919.jpg" /></img>
+		</catm>
+		<catm id="1481452" nf="0">
+		<n><![CDATA[Corolla LE 1.8]]></n>
+		<lnk url="http://xml.shopping.uol.com.br/corolla-le-1-8_1481452.html?idtURL=64806" />
+		<img><scr url="http://image.shopping.uol.com.br/100x100/product/00/01/48/14/1481452.jpg" /></img>
+		</catm>
+		<catm id="2116502" nf="0">
+		<n><![CDATA[TV Philips Full HD 32PFL5604D 32" LCD]]></n>
+		<lnk url="http://xml.shopping.uol.com.br/tv-philips-full-hd-32pfl5604d-32-lcd_2116502.html?idtURL=64806" />
+		<img><scr url="http://image.shopping.uol.com.br/100x100/product/00/02/11/65/2116502.jpg" /></img>
+		</catm>
+		<catm id="1953197" nf="0">
+		<n><![CDATA[Celular Nokia 5530 GSM Desbloqueado]]></n>
+		<lnk url="http://xml.shopping.uol.com.br/celular-nokia-5530-gsm-desbloqueado_1953197.html?idtURL=64806" />
+		<img><scr url="http://image.shopping.uol.com.br/100x100/product/00/01/95/31/1953197.jpg" /></img>
+		</catm>
+		<catm id="1870484" nf="0">
+		<n><![CDATA[Webcam Microsoft Lifecam VX-3000]]></n>
+		<lnk url="http://xml.shopping.uol.com.br/webcam-microsoft-lifecam-vx-3000_1870484.html?idtURL=64806" />
+		<img><scr url="http://image.shopping.uol.com.br/100x100/product/00/01/87/04/1870484.jpg" /></img>
+		</catm>
+		<catm id="1921480" nf="0">
+		<n><![CDATA[Console de Videogame Sony PlayStation 3 Slim]]></n>
+		<lnk url="http://xml.shopping.uol.com.br/console-de-videogame-sony-playstation-3-slim_1921480.html?idtURL=64806" />
+		<img><scr url="http://image.shopping.uol.com.br/100x100/product/00/01/92/14/1921480.jpg" /></img>
+		</catm>
+	</pc>
+</shoppinguolafiliados>

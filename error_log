@@ -1,0 +1,4 @@
+[10-May-2026 23:25:59 America/Fortaleza] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home1/rs31936/public_html/portfolio/zapt/vitrine.php:38
+Stack trace:
+#0 {main}
+  thrown in /home1/rs31936/public_html/portfolio/zapt/vitrine.php on line 38
